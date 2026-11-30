@@ -4,7 +4,7 @@
 
 Практический матричный анализатор для выбора реактивного движка под реальные продуктовые сценарии (для **Desktop / Laptop** и **Mobile / Low-RAM**), объединяющий физические замеры двух изолированных стендов и чек-лист архитектурных возможностей API:
 1. **Вычислительный коллайдер:** [`mol-collider-benchmark`](https://github.com/pravosleva/mol-collider-benchmark) (`2026-11-30T01:36:52.061Z`)
-2. **Коллайдер памяти и GC:** [`reactive-memory-benchmark`](https://github.com/pravosleva/reactive-memory-benchmark) (`2026-11-30T01:39:38.998Z`)
+2. **Коллайдер памяти и GC:** [`reactive-memory-benchmark`](https://github.com/pravosleva/reactive-memory-benchmark) (`2026-11-30T01:43:53.752Z`)
 
 ## 1. Матрица рекомендаций по сценариям (Топ-5)
 
@@ -14,11 +14,11 @@
 
 | Место | 💻 Desktop / Laptop (стандартный ПК) | 📱 Mobile / Low-RAM (жёсткий лимит памяти) |
 | :---: | :--- | :--- |
-| **#1** | **@angular/core (Signals)** `v22.3.0` (**80.6**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**73.4**) — `515.8 B/node`, `119.4 B/tick` |
-| **#2** | **$mol ($mol_wire_solo)** `v1.0.1859` (**73.7**) — `6087 ops/s`, `368 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**68.8**) — `368 B/node`, `582.8 B/tick` |
-| **#3** | **@vue/reactivity** `v3.5.46` (**66.8**) — `7224 ops/s`, `326.5 B/node` | **@vue/reactivity** `v3.5.46` (**63.2**) — `326.5 B/node`, `247.4 B/tick` |
-| **#4** | **@pravosleva/reactive-engine** `v3.0.6` (**66.1**) — `8245 ops/s`, `615.2 B/node` | **alien-signals** `v3.2.1` (**62.3**) — `251.1 B/node`, `121.9 B/tick` |
-| **#5** | **MobX** `v7.1.8` (**58.3**) — `7053 ops/s`, `523.3 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**54.7**) — `615.2 B/node`, `487.5 B/tick` |
+| **#1** | **@angular/core (Signals)** `v22.3.0` (**80.5**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**73.3**) — `515.8 B/node`, `119.4 B/tick` |
+| **#2** | **$mol ($mol_wire_solo)** `v1.0.1859` (**73.7**) — `6087 ops/s`, `368.3 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**68.8**) — `368.3 B/node`, `582.9 B/tick` |
+| **#3** | **@pravosleva/reactive-engine** `v3.0.6` (**66.1**) — `8245 ops/s`, `615.2 B/node` | **alien-signals** `v3.2.1` (**62.3**) — `251.1 B/node`, `121.9 B/tick` |
+| **#4** | **@vue/reactivity** `v3.5.46` (**62.2**) — `7224 ops/s`, `329.2 B/node` | **@vue/reactivity** `v3.5.46` (**57.4**) — `329.2 B/node`, `471.4 B/tick` |
+| **#5** | **MobX** `v7.1.8` (**58.4**) — `7053 ops/s`, `522.8 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**54.7**) — `615.2 B/node`, `487.5 B/tick` |
 
 ### Сценарий 2. Многошаговые формы (валидация, условные ветки, загрузка файлов)
 
@@ -26,11 +26,11 @@
 
 | Место | 💻 Desktop / Laptop (стандартный ПК) | 📱 Mobile / Low-RAM (жёсткий лимит памяти) |
 | :---: | :--- | :--- |
-| **#1** | **@angular/core (Signals)** `v22.3.0` (**82.7**) — `7848 ops/s`, `515.8 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**78.5**) — `368 B/node`, `582.8 B/tick` |
-| **#2** | **$mol ($mol_wire_solo)** `v1.0.1859` (**82.7**) — `6087 ops/s`, `368 B/node` | **@angular/core (Signals)** `v22.3.0` (**72.4**) — `515.8 B/node`, `119.4 B/tick` |
-| **#3** | **@pravosleva/reactive-engine** `v3.0.6` (**81.1**) — `8245 ops/s`, `615.2 B/node` | **@vue/reactivity** `v3.5.46` (**66.7**) — `326.5 B/node`, `247.4 B/tick` |
-| **#4** | **MobX** `v7.1.8` (**73.5**) — `7053 ops/s`, `523.3 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**64.8**) — `615.2 B/node`, `487.5 B/tick` |
-| **#5** | **Reatom (@reatom/core)** `v1001.3.0` (**73.2**) — `6504 ops/s`, `1620.1 B/node` | **MobX** `v7.1.8` (**60.1**) — `523.3 B/node`, `1544.6 B/tick` |
+| **#1** | **@angular/core (Signals)** `v22.3.0` (**82.7**) — `7848 ops/s`, `515.8 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**78.5**) — `368.3 B/node`, `582.9 B/tick` |
+| **#2** | **$mol ($mol_wire_solo)** `v1.0.1859` (**82.7**) — `6087 ops/s`, `368.3 B/node` | **@angular/core (Signals)** `v22.3.0` (**72.3**) — `515.8 B/node`, `119.4 B/tick` |
+| **#3** | **@pravosleva/reactive-engine** `v3.0.6` (**81**) — `8245 ops/s`, `615.2 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**64.8**) — `615.2 B/node`, `487.5 B/tick` |
+| **#4** | **MobX** `v7.1.8` (**73.6**) — `7053 ops/s`, `522.8 B/node` | **@vue/reactivity** `v3.5.46` (**64.3**) — `329.2 B/node`, `471.4 B/tick` |
+| **#5** | **Reatom (@reatom/core)** `v1001.3.0` (**73.2**) — `6504 ops/s`, `1620.1 B/node` | **MobX** `v7.1.8` (**60.2**) — `522.8 B/node`, `1545.1 B/tick` |
 
 ### Сценарий 3. Личный кабинет на микрофронтендах (MFE разных команд)
 
@@ -38,11 +38,11 @@
 
 | Место | 💻 Desktop / Laptop (стандартный ПК) | 📱 Mobile / Low-RAM (жёсткий лимит памяти) |
 | :---: | :--- | :--- |
-| **#1** | **$mol ($mol_wire_solo)** `v1.0.1859` (**81.3**) — `6087 ops/s`, `368 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**76.7**) — `368 B/node`, `582.8 B/tick` |
-| **#2** | **@angular/core (Signals)** `v22.3.0` (**74.2**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**61.3**) — `515.8 B/node`, `119.4 B/tick` |
-| **#3** | **@pravosleva/reactive-engine** `v3.0.6` (**67.6**) — `8245 ops/s`, `615.2 B/node` | **alien-signals** `v3.2.1` (**57.3**) — `251.1 B/node`, `121.9 B/tick` |
-| **#4** | **Reatom (@reatom/core)** `v1001.3.0` (**65.7**) — `6504 ops/s`, `1620.1 B/node` | **@vue/reactivity** `v3.5.46` (**57.1**) — `326.5 B/node`, `247.4 B/tick` |
-| **#5** | **MobX** `v7.1.8` (**61.6**) — `7053 ops/s`, `523.3 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**49.6**) — `615.2 B/node`, `487.5 B/tick` |
+| **#1** | **$mol ($mol_wire_solo)** `v1.0.1859` (**81.3**) — `6087 ops/s`, `368.3 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**76.7**) — `368.3 B/node`, `582.9 B/tick` |
+| **#2** | **@angular/core (Signals)** `v22.3.0` (**74.1**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**61.2**) — `515.8 B/node`, `119.4 B/tick` |
+| **#3** | **@pravosleva/reactive-engine** `v3.0.6` (**67.6**) — `8245 ops/s`, `615.2 B/node` | **alien-signals** `v3.2.1` (**57.4**) — `251.1 B/node`, `121.9 B/tick` |
+| **#4** | **Reatom (@reatom/core)** `v1001.3.0` (**65.6**) — `6504 ops/s`, `1620.1 B/node` | **@vue/reactivity** `v3.5.46` (**54.7**) — `329.2 B/node`, `471.4 B/tick` |
+| **#5** | **MobX** `v7.1.8` (**61.7**) — `7053 ops/s`, `522.8 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**49.6**) — `615.2 B/node`, `487.5 B/tick` |
 
 ### Сценарий 4. Серверный рендеринг (SSR: Next.js, Nuxt, Angular Universal)
 
@@ -50,11 +50,11 @@
 
 | Место | 💻 Desktop / Laptop (стандартный ПК) | 📱 Mobile / Low-RAM (жёсткий лимит памяти) |
 | :---: | :--- | :--- |
-| **#1** | **$mol ($mol_wire_solo)** `v1.0.1859` (**79.4**) — `6087 ops/s`, `368 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**75.4**) — `368 B/node`, `582.8 B/tick` |
-| **#2** | **@angular/core (Signals)** `v22.3.0` (**77.3**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**66**) — `515.8 B/node`, `119.4 B/tick` |
-| **#3** | **@pravosleva/reactive-engine** `v3.0.6` (**69.5**) — `8245 ops/s`, `615.2 B/node` | **@vue/reactivity** `v3.5.46` (**61.3**) — `326.5 B/node`, `247.4 B/tick` |
-| **#4** | **Reatom (@reatom/core)** `v1001.3.0` (**66.2**) — `6504 ops/s`, `1620.1 B/node` | **alien-signals** `v3.2.1` (**60**) — `251.1 B/node`, `121.9 B/tick` |
-| **#5** | **@vue/reactivity** `v3.5.46` (**66**) — `7224 ops/s`, `326.5 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**54.5**) — `615.2 B/node`, `487.5 B/tick` |
+| **#1** | **$mol ($mol_wire_solo)** `v1.0.1859` (**79.4**) — `6087 ops/s`, `368.3 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**75.4**) — `368.3 B/node`, `582.9 B/tick` |
+| **#2** | **@angular/core (Signals)** `v22.3.0` (**77.2**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**65.9**) — `515.8 B/node`, `119.4 B/tick` |
+| **#3** | **@pravosleva/reactive-engine** `v3.0.6` (**69.5**) — `8245 ops/s`, `615.2 B/node` | **alien-signals** `v3.2.1` (**60**) — `251.1 B/node`, `121.9 B/tick` |
+| **#4** | **Reatom (@reatom/core)** `v1001.3.0` (**66.2**) — `6504 ops/s`, `1620.1 B/node` | **@vue/reactivity** `v3.5.46` (**58.8**) — `329.2 B/node`, `471.4 B/tick` |
+| **#5** | **@vue/reactivity** `v3.5.46` (**64.8**) — `7224 ops/s`, `329.2 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**54.4**) — `615.2 B/node`, `487.5 B/tick` |
 
 ### Сценарий 5. Реалтайм-дашборды и стриминг (WebSocket, графики, тикеры)
 
@@ -63,10 +63,10 @@
 | Место | 💻 Desktop / Laptop (стандартный ПК) | 📱 Mobile / Low-RAM (жёсткий лимит памяти) |
 | :---: | :--- | :--- |
 | **#1** | **@angular/core (Signals)** `v22.3.0` (**85.2**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**78**) — `515.8 B/node`, `119.4 B/tick` |
-| **#2** | **@vue/reactivity** `v3.5.46` (**65.8**) — `7224 ops/s`, `326.5 B/node` | **alien-signals** `v3.2.1` (**70.7**) — `251.1 B/node`, `121.9 B/tick` |
-| **#3** | **$mol ($mol_wire_solo)** `v1.0.1859` (**64.5**) — `6087 ops/s`, `368 B/node` | **@vue/reactivity** `v3.5.46` (**62.2**) — `326.5 B/node`, `247.4 B/tick` |
-| **#4** | **@pravosleva/reactive-engine** `v3.0.6` (**63.4**) — `8245 ops/s`, `615.2 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**59.6**) — `368 B/node`, `582.8 B/tick` |
-| **#5** | **alien-signals** `v3.2.1` (**62.1**) — `4581 ops/s`, `251.1 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**52**) — `615.2 B/node`, `487.5 B/tick` |
+| **#2** | **$mol ($mol_wire_solo)** `v1.0.1859` (**64.5**) — `6087 ops/s`, `368.3 B/node` | **alien-signals** `v3.2.1` (**70.7**) — `251.1 B/node`, `121.9 B/tick` |
+| **#3** | **@pravosleva/reactive-engine** `v3.0.6` (**63.4**) — `8245 ops/s`, `615.2 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**59.6**) — `368.3 B/node`, `582.9 B/tick` |
+| **#4** | **alien-signals** `v3.2.1` (**62.1**) — `4581 ops/s`, `251.1 B/node` | **@vue/reactivity** `v3.5.46` (**54.1**) — `329.2 B/node`, `471.4 B/tick` |
+| **#5** | **@vue/reactivity** `v3.5.46` (**58.9**) — `7224 ops/s`, `329.2 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**52**) — `615.2 B/node`, `487.5 B/tick` |
 
 ### Сценарий 6. Крупные таблицы и редактор формул (10 000+ реактивных ячеек)
 
@@ -75,10 +75,10 @@
 | Место | 💻 Desktop / Laptop (стандартный ПК) | 📱 Mobile / Low-RAM (жёсткий лимит памяти) |
 | :---: | :--- | :--- |
 | **#1** | **@angular/core (Signals)** `v22.3.0` (**80.1**) — `7848 ops/s`, `515.8 B/node` | **alien-signals** `v3.2.1` (**75.2**) — `251.1 B/node`, `121.9 B/tick` |
-| **#2** | **@vue/reactivity** `v3.5.46` (**76.9**) — `7224 ops/s`, `326.5 B/node` | **@vue/reactivity** `v3.5.46` (**72.2**) — `326.5 B/node`, `247.4 B/tick` |
-| **#3** | **$mol ($mol_wire_solo)** `v1.0.1859` (**75.3**) — `6087 ops/s`, `368 B/node` | **@angular/core (Signals)** `v22.3.0` (**70.3**) — `515.8 B/node`, `119.4 B/tick` |
-| **#4** | **@pravosleva/reactive-engine** `v3.0.6` (**71.5**) — `8245 ops/s`, `615.2 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**68.9**) — `368 B/node`, `582.8 B/tick` |
-| **#5** | **MobX** `v7.1.8` (**67**) — `7053 ops/s`, `523.3 B/node` | **@preact/signals-core** `v1.14.5` (**65.1**) — `257.5 B/node`, `313.4 B/tick` |
+| **#2** | **$mol ($mol_wire_solo)** `v1.0.1859` (**75.3**) — `6087 ops/s`, `368.3 B/node` | **@angular/core (Signals)** `v22.3.0` (**70.3**) — `515.8 B/node`, `119.4 B/tick` |
+| **#3** | **@vue/reactivity** `v3.5.46` (**74.5**) — `7224 ops/s`, `329.2 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**68.8**) — `368.3 B/node`, `582.9 B/tick` |
+| **#4** | **@pravosleva/reactive-engine** `v3.0.6` (**71.5**) — `8245 ops/s`, `615.2 B/node` | **@vue/reactivity** `v3.5.46` (**68.5**) — `329.2 B/node`, `471.4 B/tick` |
+| **#5** | **MobX** `v7.1.8` (**67**) — `7053 ops/s`, `522.8 B/node` | **@preact/signals-core** `v1.14.5` (**65**) — `257.3 B/node`, `314.6 B/tick` |
 
 ### Сценарий 7. Графические и node-based редакторы (Miro, Figma, конструкторы схем)
 
@@ -86,10 +86,10 @@
 
 | Место | 💻 Desktop / Laptop (стандартный ПК) | 📱 Mobile / Low-RAM (жёсткий лимит памяти) |
 | :---: | :--- | :--- |
-| **#1** | **@angular/core (Signals)** `v22.3.0` (**89.4**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**83.1**) — `515.8 B/node`, `119.4 B/tick` |
+| **#1** | **@angular/core (Signals)** `v22.3.0` (**89.3**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**83.1**) — `515.8 B/node`, `119.4 B/tick` |
 | **#2** | **@pravosleva/reactive-engine** `v3.0.6` (**69.5**) — `8245 ops/s`, `615.2 B/node` | **alien-signals** `v3.2.1` (**71.8**) — `251.1 B/node`, `121.9 B/tick` |
-| **#3** | **@vue/reactivity** `v3.5.46` (**69.4**) — `7224 ops/s`, `326.5 B/node` | **@vue/reactivity** `v3.5.46` (**67.6**) — `326.5 B/node`, `247.4 B/tick` |
-| **#4** | **$mol ($mol_wire_solo)** `v1.0.1859` (**66**) — `6087 ops/s`, `368 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**60.9**) — `368 B/node`, `582.8 B/tick` |
+| **#3** | **$mol ($mol_wire_solo)** `v1.0.1859` (**66**) — `6087 ops/s`, `368.3 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**60.9**) — `368.3 B/node`, `582.9 B/tick` |
+| **#4** | **@vue/reactivity** `v3.5.46` (**62.5**) — `7224 ops/s`, `329.2 B/node` | **@vue/reactivity** `v3.5.46` (**59.5**) — `329.2 B/node`, `471.4 B/tick` |
 | **#5** | **alien-signals** `v3.2.1` (**60.4**) — `4581 ops/s`, `251.1 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**56.9**) — `615.2 B/node`, `487.5 B/tick` |
 
 ### Сценарий 8. Offline-first / Local-first PWA (долгие сессии, синхронизация дельт)
@@ -98,11 +98,11 @@
 
 | Место | 💻 Desktop / Laptop (стандартный ПК) | 📱 Mobile / Low-RAM (жёсткий лимит памяти) |
 | :---: | :--- | :--- |
-| **#1** | **$mol ($mol_wire_solo)** `v1.0.1859` (**80.7**) — `6087 ops/s`, `368 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**75.3**) — `368 B/node`, `582.8 B/tick` |
-| **#2** | **@angular/core (Signals)** `v22.3.0` (**70.1**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**61.3**) — `515.8 B/node`, `119.4 B/tick` |
-| **#3** | **@pravosleva/reactive-engine** `v3.0.6` (**62.7**) — `8245 ops/s`, `615.2 B/node` | **@vue/reactivity** `v3.5.46` (**57**) — `326.5 B/node`, `247.4 B/tick` |
-| **#4** | **@vue/reactivity** `v3.5.46` (**58.8**) — `7224 ops/s`, `326.5 B/node` | **alien-signals** `v3.2.1` (**56.7**) — `251.1 B/node`, `121.9 B/tick` |
-| **#5** | **MobX** `v7.1.8` (**56.1**) — `7053 ops/s`, `523.3 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**48.3**) — `615.2 B/node`, `487.5 B/tick` |
+| **#1** | **$mol ($mol_wire_solo)** `v1.0.1859` (**80.7**) — `6087 ops/s`, `368.3 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**75.2**) — `368.3 B/node`, `582.9 B/tick` |
+| **#2** | **@angular/core (Signals)** `v22.3.0` (**70**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**61.2**) — `515.8 B/node`, `119.4 B/tick` |
+| **#3** | **@pravosleva/reactive-engine** `v3.0.6` (**62.7**) — `8245 ops/s`, `615.2 B/node` | **alien-signals** `v3.2.1` (**56.8**) — `251.1 B/node`, `121.9 B/tick` |
+| **#4** | **@vue/reactivity** `v3.5.46` (**56.4**) — `7224 ops/s`, `329.2 B/node` | **@vue/reactivity** `v3.5.46` (**53.4**) — `329.2 B/node`, `471.4 B/tick` |
+| **#5** | **MobX** `v7.1.8` (**56.3**) — `7053 ops/s`, `522.8 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**48.3**) — `615.2 B/node`, `487.5 B/tick` |
 
 ### Сценарий 9. Мессенджер с множеством чат-комнат (треды, непрочитанные, кэш истории)
 
@@ -110,11 +110,11 @@
 
 | Место | 💻 Desktop / Laptop (стандартный ПК) | 📱 Mobile / Low-RAM (жёсткий лимит памяти) |
 | :---: | :--- | :--- |
-| **#1** | **$mol ($mol_wire_solo)** `v1.0.1859` (**78.5**) — `6087 ops/s`, `368 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**73.7**) — `368 B/node`, `582.8 B/tick` |
-| **#2** | **@angular/core (Signals)** `v22.3.0` (**67.5**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**63.6**) — `515.8 B/node`, `119.4 B/tick` |
-| **#3** | **@vue/reactivity** `v3.5.46` (**62**) — `7224 ops/s`, `326.5 B/node` | **alien-signals** `v3.2.1` (**61.6**) — `251.1 B/node`, `121.9 B/tick` |
-| **#4** | **@pravosleva/reactive-engine** `v3.0.6` (**59.9**) — `8245 ops/s`, `615.2 B/node` | **@vue/reactivity** `v3.5.46` (**60.7**) — `326.5 B/node`, `247.4 B/tick` |
-| **#5** | **MobX** `v7.1.8` (**55.2**) — `7053 ops/s`, `523.3 B/node` | **@preact/signals-core** `v1.14.5` (**50.3**) — `257.5 B/node`, `313.4 B/tick` |
+| **#1** | **$mol ($mol_wire_solo)** `v1.0.1859` (**78.5**) — `6087 ops/s`, `368.3 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**73.7**) — `368.3 B/node`, `582.9 B/tick` |
+| **#2** | **@angular/core (Signals)** `v22.3.0` (**67.4**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**63.5**) — `515.8 B/node`, `119.4 B/tick` |
+| **#3** | **@pravosleva/reactive-engine** `v3.0.6` (**59.9**) — `8245 ops/s`, `615.2 B/node` | **alien-signals** `v3.2.1` (**61.7**) — `251.1 B/node`, `121.9 B/tick` |
+| **#4** | **@vue/reactivity** `v3.5.46` (**59.5**) — `7224 ops/s`, `329.2 B/node` | **@vue/reactivity** `v3.5.46` (**57**) — `329.2 B/node`, `471.4 B/tick` |
+| **#5** | **MobX** `v7.1.8` (**55.3**) — `7053 ops/s`, `522.8 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**50.2**) — `615.2 B/node`, `487.5 B/tick` |
 
 ### Сценарий 10. Инвестиционное приложение и трейдинг (поток котировок и графики)
 
@@ -123,9 +123,9 @@
 | Место | 💻 Desktop / Laptop (стандартный ПК) | 📱 Mobile / Low-RAM (жёсткий лимит памяти) |
 | :---: | :--- | :--- |
 | **#1** | **@angular/core (Signals)** `v22.3.0` (**89.1**) — `7848 ops/s`, `515.8 B/node` | **@angular/core (Signals)** `v22.3.0` (**82.9**) — `515.8 B/node`, `119.4 B/tick` |
-| **#2** | **@pravosleva/reactive-engine** `v3.0.6` (**69.5**) — `8245 ops/s`, `615.2 B/node` | **alien-signals** `v3.2.1` (**72.5**) — `251.1 B/node`, `121.9 B/tick` |
-| **#3** | **@vue/reactivity** `v3.5.46` (**68.8**) — `7224 ops/s`, `326.5 B/node` | **@vue/reactivity** `v3.5.46` (**67**) — `326.5 B/node`, `247.4 B/tick` |
-| **#4** | **$mol ($mol_wire_solo)** `v1.0.1859` (**64.7**) — `6087 ops/s`, `368 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**59.6**) — `368 B/node`, `582.8 B/tick` |
+| **#2** | **@pravosleva/reactive-engine** `v3.0.6` (**69.5**) — `8245 ops/s`, `615.2 B/node` | **alien-signals** `v3.2.1` (**72.6**) — `251.1 B/node`, `121.9 B/tick` |
+| **#3** | **$mol ($mol_wire_solo)** `v1.0.1859` (**64.7**) — `6087 ops/s`, `368.3 B/node` | **$mol ($mol_wire_solo)** `v1.0.1859` (**59.6**) — `368.3 B/node`, `582.9 B/tick` |
+| **#4** | **@vue/reactivity** `v3.5.46` (**61.9**) — `7224 ops/s`, `329.2 B/node` | **@vue/reactivity** `v3.5.46` (**58.9**) — `329.2 B/node`, `471.4 B/tick` |
 | **#5** | **alien-signals** `v3.2.1` (**61.2**) — `4581 ops/s`, `251.1 B/node` | **@pravosleva/reactive-engine** `v3.0.6` (**56.9**) — `615.2 B/node`, `487.5 B/tick` |
 
 ## 2. Как оцениваются архитектурные свойства движка (`isolation` и `ergonomics`)
