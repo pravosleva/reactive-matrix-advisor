@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T01:37:20.858Z",
+  "generatedAt": "2026-11-30T01:40:27.096Z",
   "sources": {
     "colliderTimestamp": "2026-11-30T01:36:52.061Z",
-    "memoryTimestamp": "2026-11-29T21:16:49.846Z"
+    "memoryTimestamp": "2026-11-30T01:39:38.998Z"
   },
   "engines": [
     {
@@ -12,17 +12,17 @@
       "opsPerSec": 8245,
       "bestTimeMs": 606.44,
       "hardCalls": 3,
-      "nodeBytes": 615,
+      "nodeBytes": 615.2,
       "tickAllocBytes": 487.5,
-      "leakBytes": 24.34,
+      "leakBytes": 34.81,
       "isolation": 75,
       "ergonomics": 100,
       "norm": {
         "speed": 100,
         "smartGraph": 100,
-        "nodeMem": 40.829268292682926,
+        "nodeMem": 40.815994798439526,
         "tickMem": 24.492307692307694,
-        "leak": 4.108463434675431,
+        "leak": 2.872737719046251,
         "isolation": 75,
         "ergonomics": 100
       }
@@ -36,7 +36,7 @@
       "hardCalls": 3,
       "nodeBytes": 515.8,
       "tickAllocBytes": 119.4,
-      "leakBytes": 50.79,
+      "leakBytes": 38.59,
       "isolation": 100,
       "ergonomics": 80,
       "norm": {
@@ -44,7 +44,7 @@
         "smartGraph": 100,
         "nodeMem": 48.68165955796821,
         "tickMem": 100,
-        "leak": 1.9688915140775742,
+        "leak": 2.5913449080072555,
         "isolation": 100,
         "ergonomics": 80
       }
@@ -56,17 +56,17 @@
       "opsPerSec": 7224,
       "bestTimeMs": 692.12,
       "hardCalls": 3,
-      "nodeBytes": 330.2,
-      "tickAllocBytes": 183.4,
-      "leakBytes": 18.96,
+      "nodeBytes": 326.5,
+      "tickAllocBytes": 247.4,
+      "leakBytes": 23.4,
       "isolation": 75,
       "ergonomics": 40,
       "norm": {
         "speed": 87.61673741661613,
         "smartGraph": 100,
-        "nodeMem": 76.04482132041187,
-        "tickMem": 65.10359869138496,
-        "leak": 5.2742616033755265,
+        "nodeMem": 76.90658499234303,
+        "tickMem": 48.26192400970089,
+        "leak": 4.273504273504273,
         "isolation": 75,
         "ergonomics": 40
       }
@@ -78,17 +78,17 @@
       "opsPerSec": 7053,
       "bestTimeMs": 708.9,
       "hardCalls": 3,
-      "nodeBytes": 522.7,
-      "tickAllocBytes": 1544.7,
-      "leakBytes": 77.82,
+      "nodeBytes": 523.3,
+      "tickAllocBytes": 1544.6,
+      "leakBytes": 88.26,
       "isolation": 75,
       "ergonomics": 80,
       "norm": {
         "speed": 85.54275318374772,
         "smartGraph": 100,
-        "nodeMem": 48.03902812320642,
-        "tickMem": 7.72965624393086,
-        "leak": 1.285016705217168,
+        "nodeMem": 47.98394802216702,
+        "tickMem": 7.73015667486728,
+        "leak": 1.1330160888284613,
         "isolation": 75,
         "ergonomics": 80
       }
@@ -101,16 +101,16 @@
       "bestTimeMs": 768.73,
       "hardCalls": 3,
       "nodeBytes": 1620.1,
-      "tickAllocBytes": 2007.3,
-      "leakBytes": 27.09,
+      "tickAllocBytes": 2001.2,
+      "leakBytes": 26.18,
       "isolation": 100,
       "ergonomics": 80,
       "norm": {
         "speed": 78.88417222559127,
         "smartGraph": 100,
         "nodeMem": 15.499043268934019,
-        "tickMem": 5.94828874607682,
-        "leak": 3.69139904023625,
+        "tickMem": 5.966420147911253,
+        "leak": 3.819709702062643,
         "isolation": 100,
         "ergonomics": 80
       }
@@ -122,16 +122,16 @@
       "opsPerSec": 6087,
       "bestTimeMs": 821.48,
       "hardCalls": 3,
-      "nodeBytes": 367.8,
-      "tickAllocBytes": 581.5,
+      "nodeBytes": 368,
+      "tickAllocBytes": 582.8,
       "leakBytes": 0,
       "isolation": 75,
       "ergonomics": 80,
       "norm": {
         "speed": 73.82656155245604,
         "smartGraph": 100,
-        "nodeMem": 68.27079934747144,
-        "tickMem": 20.53310404127257,
+        "nodeMem": 68.2336956521739,
+        "tickMem": 20.487302676733016,
         "leak": 100,
         "isolation": 75,
         "ergonomics": 80
@@ -144,17 +144,17 @@
       "opsPerSec": 5424,
       "bestTimeMs": 921.8,
       "hardCalls": 4,
-      "nodeBytes": 447.1,
+      "nodeBytes": 446.8,
       "tickAllocBytes": 1343.6,
-      "leakBytes": 123.81,
+      "leakBytes": 120.98,
       "isolation": 75,
       "ergonomics": 60,
       "norm": {
         "speed": 65.78532443905397,
         "smartGraph": 70,
-        "nodeMem": 56.1619324535898,
+        "nodeMem": 56.19964189794091,
         "tickMem": 8.886573384935993,
-        "leak": 0.8076892011953799,
+        "leak": 0.8265829062654985,
         "isolation": 75,
         "ergonomics": 60
       }
@@ -166,17 +166,17 @@
       "opsPerSec": 4612,
       "bestTimeMs": 1084.2,
       "hardCalls": 5,
-      "nodeBytes": 518,
-      "tickAllocBytes": 2943.2,
-      "leakBytes": 115.32,
+      "nodeBytes": 518.1,
+      "tickAllocBytes": 2927.5,
+      "leakBytes": 122.63,
       "isolation": 75,
       "ergonomics": 40,
       "norm": {
         "speed": 55.936931473620376,
         "smartGraph": 40,
-        "nodeMem": 48.47490347490348,
-        "tickMem": 4.05680891546616,
-        "leak": 0.8671522719389525,
+        "nodeMem": 48.46554719166184,
+        "tickMem": 4.078565328778821,
+        "leak": 0.8154611432765229,
         "isolation": 75,
         "ergonomics": 40
       }
@@ -189,16 +189,16 @@
       "bestTimeMs": 1091.35,
       "hardCalls": 5,
       "nodeBytes": 251.1,
-      "tickAllocBytes": 120.5,
-      "leakBytes": 24.6,
+      "tickAllocBytes": 121.9,
+      "leakBytes": 34.44,
       "isolation": 75,
       "ergonomics": 20,
       "norm": {
         "speed": 55.560946027895696,
         "smartGraph": 40,
         "nodeMem": 100,
-        "tickMem": 99.08713692946058,
-        "leak": 4.0650406504065035,
+        "tickMem": 97.94913863822805,
+        "leak": 2.9036004645760745,
         "isolation": 75,
         "ergonomics": 20
       }
@@ -210,17 +210,17 @@
       "opsPerSec": 4467,
       "bestTimeMs": 1119.22,
       "hardCalls": 5,
-      "nodeBytes": 257.3,
-      "tickAllocBytes": 277.8,
-      "leakBytes": 19.25,
+      "nodeBytes": 257.5,
+      "tickAllocBytes": 313.4,
+      "leakBytes": 11.84,
       "isolation": 25,
       "ergonomics": 20,
       "norm": {
         "speed": 54.17828987265009,
         "smartGraph": 40,
-        "nodeMem": 97.59036144578313,
-        "tickMem": 42.98056155507559,
-        "leak": 5.194805194805195,
+        "nodeMem": 97.51456310679612,
+        "tickMem": 38.09827696234844,
+        "leak": 8.445945945945946,
         "isolation": 25,
         "ergonomics": 20
       }
@@ -232,17 +232,17 @@
       "opsPerSec": 3763,
       "bestTimeMs": 1328.73,
       "hardCalls": 6,
-      "nodeBytes": 5829.2,
+      "nodeBytes": 5828.9,
       "tickAllocBytes": 3379,
-      "leakBytes": 109.88,
+      "leakBytes": 115.33,
       "isolation": 100,
       "ergonomics": 80,
       "norm": {
         "speed": 45.639781685870226,
         "smartGraph": 15,
-        "nodeMem": 4.307623687641529,
+        "nodeMem": 4.307845391068641,
         "tickMem": 3.5335898194732174,
-        "leak": 0.9100837277029487,
+        "leak": 0.8670770831526923,
         "isolation": 100,
         "ergonomics": 80
       }
@@ -258,12 +258,12 @@
           "engine": "@angular/core (Signals)",
           "version": "v22.3.0",
           "tag": "Framework Signals + DI",
-          "score": 80.5,
+          "score": 80.6,
           "opsPerSec": 7848,
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "$mol ($mol_wire_solo)",
@@ -272,31 +272,31 @@
           "score": 73.7,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@vue/reactivity",
           "version": "v3.5.46",
           "tag": "Balanced Core + EffectScope",
-          "score": 70.3,
+          "score": 66.8,
           "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 66.3,
+          "score": 66.1,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         },
         {
           "engine": "MobX",
@@ -305,9 +305,9 @@
           "score": 58.3,
           "opsPerSec": 7053,
           "hardCalls": 3,
-          "nodeBytes": 522.7,
-          "tickAllocBytes": 1544.7,
-          "leakBytes": 77.82
+          "nodeBytes": 523.3,
+          "tickAllocBytes": 1544.6,
+          "leakBytes": 88.26
         }
       ],
       "mobileTop5": [
@@ -315,56 +315,56 @@
           "engine": "@angular/core (Signals)",
           "version": "v22.3.0",
           "tag": "Framework Signals + DI",
-          "score": 73.3,
+          "score": 73.4,
           "opsPerSec": 7848,
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "$mol ($mol_wire_solo)",
           "version": "v1.0.1859",
           "tag": "Quantum Graph + Deep Compare",
-          "score": 68.9,
+          "score": 68.8,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@vue/reactivity",
           "version": "v3.5.46",
           "tag": "Balanced Core + EffectScope",
-          "score": 67.4,
+          "score": 63.2,
           "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "alien-signals",
           "version": "v3.2.1",
           "tag": "Low-level Primitive",
-          "score": 62.7,
+          "score": 62.3,
           "opsPerSec": 4581,
           "hardCalls": 5,
           "nodeBytes": 251.1,
-          "tickAllocBytes": 120.5,
-          "leakBytes": 24.6
+          "tickAllocBytes": 121.9,
+          "leakBytes": 34.44
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 54.9,
+          "score": 54.7,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         }
       ],
       "weights": {
@@ -402,7 +402,7 @@
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "$mol ($mol_wire_solo)",
@@ -411,20 +411,20 @@
           "score": 82.7,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 81.2,
+          "score": 81.1,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         },
         {
           "engine": "MobX",
@@ -433,9 +433,9 @@
           "score": 73.5,
           "opsPerSec": 7053,
           "hardCalls": 3,
-          "nodeBytes": 522.7,
-          "tickAllocBytes": 1544.7,
-          "leakBytes": 77.82
+          "nodeBytes": 523.3,
+          "tickAllocBytes": 1544.6,
+          "leakBytes": 88.26
         },
         {
           "engine": "Reatom (@reatom/core)",
@@ -445,8 +445,8 @@
           "opsPerSec": 6504,
           "hardCalls": 3,
           "nodeBytes": 1620.1,
-          "tickAllocBytes": 2007.3,
-          "leakBytes": 27.09
+          "tickAllocBytes": 2001.2,
+          "leakBytes": 26.18
         }
       ],
       "mobileTop5": [
@@ -457,53 +457,53 @@
           "score": 78.5,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@angular/core (Signals)",
           "version": "v22.3.0",
           "tag": "Framework Signals + DI",
-          "score": 72.3,
+          "score": 72.4,
           "opsPerSec": 7848,
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "@vue/reactivity",
           "version": "v3.5.46",
           "tag": "Balanced Core + EffectScope",
-          "score": 68.4,
+          "score": 66.7,
           "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 65,
+          "score": 64.8,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         },
         {
           "engine": "MobX",
           "version": "v7.1.8",
           "tag": "OOP Observable + Comparers",
-          "score": 60.2,
+          "score": 60.1,
           "opsPerSec": 7053,
           "hardCalls": 3,
-          "nodeBytes": 522.7,
-          "tickAllocBytes": 1544.7,
-          "leakBytes": 77.82
+          "nodeBytes": 523.3,
+          "tickAllocBytes": 1544.6,
+          "leakBytes": 88.26
         }
       ],
       "weights": {
@@ -539,42 +539,42 @@
           "score": 81.3,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@angular/core (Signals)",
           "version": "v22.3.0",
           "tag": "Framework Signals + DI",
-          "score": 74.1,
+          "score": 74.2,
           "opsPerSec": 7848,
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 67.8,
+          "score": 67.6,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         },
         {
           "engine": "Reatom (@reatom/core)",
           "version": "v1001.3.0",
           "tag": "Transactional Atom Graph",
-          "score": 65.6,
+          "score": 65.7,
           "opsPerSec": 6504,
           "hardCalls": 3,
           "nodeBytes": 1620.1,
-          "tickAllocBytes": 2007.3,
-          "leakBytes": 27.09
+          "tickAllocBytes": 2001.2,
+          "leakBytes": 26.18
         },
         {
           "engine": "MobX",
@@ -583,9 +583,9 @@
           "score": 61.6,
           "opsPerSec": 7053,
           "hardCalls": 3,
-          "nodeBytes": 522.7,
-          "tickAllocBytes": 1544.7,
-          "leakBytes": 77.82
+          "nodeBytes": 523.3,
+          "tickAllocBytes": 1544.6,
+          "leakBytes": 88.26
         }
       ],
       "mobileTop5": [
@@ -593,56 +593,56 @@
           "engine": "$mol ($mol_wire_solo)",
           "version": "v1.0.1859",
           "tag": "Quantum Graph + Deep Compare",
-          "score": 76.8,
+          "score": 76.7,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@angular/core (Signals)",
           "version": "v22.3.0",
           "tag": "Framework Signals + DI",
-          "score": 61.2,
+          "score": 61.3,
           "opsPerSec": 7848,
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
-        },
-        {
-          "engine": "@vue/reactivity",
-          "version": "v3.5.46",
-          "tag": "Balanced Core + EffectScope",
-          "score": 58.9,
-          "opsPerSec": 7224,
-          "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "leakBytes": 38.59
         },
         {
           "engine": "alien-signals",
           "version": "v3.2.1",
           "tag": "Low-level Primitive",
-          "score": 57.7,
+          "score": 57.3,
           "opsPerSec": 4581,
           "hardCalls": 5,
           "nodeBytes": 251.1,
-          "tickAllocBytes": 120.5,
-          "leakBytes": 24.6
+          "tickAllocBytes": 121.9,
+          "leakBytes": 34.44
+        },
+        {
+          "engine": "@vue/reactivity",
+          "version": "v3.5.46",
+          "tag": "Balanced Core + EffectScope",
+          "score": 57.1,
+          "opsPerSec": 7224,
+          "hardCalls": 3,
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 49.9,
+          "score": 49.6,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         }
       ],
       "weights": {
@@ -678,42 +678,31 @@
           "score": 79.4,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@angular/core (Signals)",
           "version": "v22.3.0",
           "tag": "Framework Signals + DI",
-          "score": 77.2,
+          "score": 77.3,
           "opsPerSec": 7848,
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 69.7,
+          "score": 69.5,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
-        },
-        {
-          "engine": "@vue/reactivity",
-          "version": "v3.5.46",
-          "tag": "Balanced Core + EffectScope",
-          "score": 66.9,
-          "opsPerSec": 7224,
-          "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "leakBytes": 34.81
         },
         {
           "engine": "Reatom (@reatom/core)",
@@ -723,8 +712,19 @@
           "opsPerSec": 6504,
           "hardCalls": 3,
           "nodeBytes": 1620.1,
-          "tickAllocBytes": 2007.3,
-          "leakBytes": 27.09
+          "tickAllocBytes": 2001.2,
+          "leakBytes": 26.18
+        },
+        {
+          "engine": "@vue/reactivity",
+          "version": "v3.5.46",
+          "tag": "Balanced Core + EffectScope",
+          "score": 66,
+          "opsPerSec": 7224,
+          "hardCalls": 3,
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         }
       ],
       "mobileTop5": [
@@ -735,53 +735,53 @@
           "score": 75.4,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@angular/core (Signals)",
           "version": "v22.3.0",
           "tag": "Framework Signals + DI",
-          "score": 65.8,
+          "score": 66,
           "opsPerSec": 7848,
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "@vue/reactivity",
           "version": "v3.5.46",
           "tag": "Balanced Core + EffectScope",
-          "score": 63,
+          "score": 61.3,
           "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "alien-signals",
           "version": "v3.2.1",
           "tag": "Low-level Primitive",
-          "score": 60.3,
+          "score": 60,
           "opsPerSec": 4581,
           "hardCalls": 5,
           "nodeBytes": 251.1,
-          "tickAllocBytes": 120.5,
-          "leakBytes": 24.6
+          "tickAllocBytes": 121.9,
+          "leakBytes": 34.44
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 54.7,
+          "score": 54.5,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         }
       ],
       "weights": {
@@ -819,18 +819,18 @@
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "@vue/reactivity",
           "version": "v3.5.46",
           "tag": "Balanced Core + EffectScope",
-          "score": 70.9,
+          "score": 65.8,
           "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "$mol ($mol_wire_solo)",
@@ -839,31 +839,31 @@
           "score": 64.5,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 63.6,
+          "score": 63.4,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         },
         {
           "engine": "alien-signals",
           "version": "v3.2.1",
           "tag": "Low-level Primitive",
-          "score": 62.6,
+          "score": 62.1,
           "opsPerSec": 4581,
           "hardCalls": 5,
           "nodeBytes": 251.1,
-          "tickAllocBytes": 120.5,
-          "leakBytes": 24.6
+          "tickAllocBytes": 121.9,
+          "leakBytes": 34.44
         }
       ],
       "mobileTop5": [
@@ -876,29 +876,29 @@
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "alien-signals",
           "version": "v3.2.1",
           "tag": "Low-level Primitive",
-          "score": 71.2,
+          "score": 70.7,
           "opsPerSec": 4581,
           "hardCalls": 5,
           "nodeBytes": 251.1,
-          "tickAllocBytes": 120.5,
-          "leakBytes": 24.6
+          "tickAllocBytes": 121.9,
+          "leakBytes": 34.44
         },
         {
           "engine": "@vue/reactivity",
           "version": "v3.5.46",
           "tag": "Balanced Core + EffectScope",
-          "score": 68,
+          "score": 62.2,
           "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "$mol ($mol_wire_solo)",
@@ -907,20 +907,20 @@
           "score": 59.6,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 52.1,
+          "score": 52,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         }
       ],
       "weights": {
@@ -958,18 +958,18 @@
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "@vue/reactivity",
           "version": "v3.5.46",
           "tag": "Balanced Core + EffectScope",
-          "score": 78.4,
+          "score": 76.9,
           "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "$mol ($mol_wire_solo)",
@@ -978,20 +978,20 @@
           "score": 75.3,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 71.6,
+          "score": 71.5,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         },
         {
           "engine": "MobX",
@@ -1000,9 +1000,9 @@
           "score": 67,
           "opsPerSec": 7053,
           "hardCalls": 3,
-          "nodeBytes": 522.7,
-          "tickAllocBytes": 1544.7,
-          "leakBytes": 77.82
+          "nodeBytes": 523.3,
+          "tickAllocBytes": 1544.6,
+          "leakBytes": 88.26
         }
       ],
       "mobileTop5": [
@@ -1010,23 +1010,23 @@
           "engine": "alien-signals",
           "version": "v3.2.1",
           "tag": "Low-level Primitive",
-          "score": 75.4,
+          "score": 75.2,
           "opsPerSec": 4581,
           "hardCalls": 5,
           "nodeBytes": 251.1,
-          "tickAllocBytes": 120.5,
-          "leakBytes": 24.6
+          "tickAllocBytes": 121.9,
+          "leakBytes": 34.44
         },
         {
           "engine": "@vue/reactivity",
           "version": "v3.5.46",
           "tag": "Balanced Core + EffectScope",
-          "score": 74.4,
+          "score": 72.2,
           "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "@angular/core (Signals)",
@@ -1037,7 +1037,7 @@
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "$mol ($mol_wire_solo)",
@@ -1046,20 +1046,20 @@
           "score": 68.9,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@preact/signals-core",
           "version": "v1.14.5",
           "tag": "Minimalist Signal Primitive",
-          "score": 65.7,
+          "score": 65.1,
           "opsPerSec": 4467,
           "hardCalls": 5,
-          "nodeBytes": 257.3,
-          "tickAllocBytes": 277.8,
-          "leakBytes": 19.25
+          "nodeBytes": 257.5,
+          "tickAllocBytes": 313.4,
+          "leakBytes": 11.84
         }
       ],
       "weights": {
@@ -1092,34 +1092,34 @@
           "engine": "@angular/core (Signals)",
           "version": "v22.3.0",
           "tag": "Framework Signals + DI",
-          "score": 89.3,
+          "score": 89.4,
           "opsPerSec": 7848,
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
-        },
-        {
-          "engine": "@vue/reactivity",
-          "version": "v3.5.46",
-          "tag": "Balanced Core + EffectScope",
-          "score": 74.5,
-          "opsPerSec": 7224,
-          "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "leakBytes": 38.59
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 69.6,
+          "score": 69.5,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
+        },
+        {
+          "engine": "@vue/reactivity",
+          "version": "v3.5.46",
+          "tag": "Balanced Core + EffectScope",
+          "score": 69.4,
+          "opsPerSec": 7224,
+          "hardCalls": 3,
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "$mol ($mol_wire_solo)",
@@ -1128,20 +1128,20 @@
           "score": 66,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "alien-signals",
           "version": "v3.2.1",
           "tag": "Low-level Primitive",
-          "score": 60.8,
+          "score": 60.4,
           "opsPerSec": 4581,
           "hardCalls": 5,
           "nodeBytes": 251.1,
-          "tickAllocBytes": 120.5,
-          "leakBytes": 24.6
+          "tickAllocBytes": 121.9,
+          "leakBytes": 34.44
         }
       ],
       "mobileTop5": [
@@ -1154,29 +1154,29 @@
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
-        },
-        {
-          "engine": "@vue/reactivity",
-          "version": "v3.5.46",
-          "tag": "Balanced Core + EffectScope",
-          "score": 73.4,
-          "opsPerSec": 7224,
-          "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "leakBytes": 38.59
         },
         {
           "engine": "alien-signals",
           "version": "v3.2.1",
           "tag": "Low-level Primitive",
-          "score": 72.2,
+          "score": 71.8,
           "opsPerSec": 4581,
           "hardCalls": 5,
           "nodeBytes": 251.1,
-          "tickAllocBytes": 120.5,
-          "leakBytes": 24.6
+          "tickAllocBytes": 121.9,
+          "leakBytes": 34.44
+        },
+        {
+          "engine": "@vue/reactivity",
+          "version": "v3.5.46",
+          "tag": "Balanced Core + EffectScope",
+          "score": 67.6,
+          "opsPerSec": 7224,
+          "hardCalls": 3,
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "$mol ($mol_wire_solo)",
@@ -1185,8 +1185,8 @@
           "score": 60.9,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
@@ -1196,9 +1196,9 @@
           "score": 56.9,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         }
       ],
       "weights": {
@@ -1234,42 +1234,42 @@
           "score": 80.7,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@angular/core (Signals)",
           "version": "v22.3.0",
           "tag": "Framework Signals + DI",
-          "score": 70,
+          "score": 70.1,
           "opsPerSec": 7848,
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 63,
+          "score": 62.7,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         },
         {
           "engine": "@vue/reactivity",
           "version": "v3.5.46",
           "tag": "Balanced Core + EffectScope",
-          "score": 60.7,
+          "score": 58.8,
           "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "MobX",
@@ -1278,9 +1278,9 @@
           "score": 56.1,
           "opsPerSec": 7053,
           "hardCalls": 3,
-          "nodeBytes": 522.7,
-          "tickAllocBytes": 1544.7,
-          "leakBytes": 77.82
+          "nodeBytes": 523.3,
+          "tickAllocBytes": 1544.6,
+          "leakBytes": 88.26
         }
       ],
       "mobileTop5": [
@@ -1291,53 +1291,53 @@
           "score": 75.3,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@angular/core (Signals)",
           "version": "v22.3.0",
           "tag": "Framework Signals + DI",
-          "score": 61.2,
+          "score": 61.3,
           "opsPerSec": 7848,
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "@vue/reactivity",
           "version": "v3.5.46",
           "tag": "Balanced Core + EffectScope",
-          "score": 59.6,
+          "score": 57,
           "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "alien-signals",
           "version": "v3.2.1",
           "tag": "Low-level Primitive",
-          "score": 57.2,
+          "score": 56.7,
           "opsPerSec": 4581,
           "hardCalls": 5,
           "nodeBytes": 251.1,
-          "tickAllocBytes": 120.5,
-          "leakBytes": 24.6
+          "tickAllocBytes": 121.9,
+          "leakBytes": 34.44
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 48.7,
+          "score": 48.3,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         }
       ],
       "weights": {
@@ -1373,42 +1373,42 @@
           "score": 78.5,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@angular/core (Signals)",
           "version": "v22.3.0",
           "tag": "Framework Signals + DI",
-          "score": 67.4,
+          "score": 67.5,
           "opsPerSec": 7848,
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "@vue/reactivity",
           "version": "v3.5.46",
           "tag": "Balanced Core + EffectScope",
-          "score": 63.7,
+          "score": 62,
           "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 60.2,
+          "score": 59.9,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         },
         {
           "engine": "MobX",
@@ -1417,9 +1417,9 @@
           "score": 55.2,
           "opsPerSec": 7053,
           "hardCalls": 3,
-          "nodeBytes": 522.7,
-          "tickAllocBytes": 1544.7,
-          "leakBytes": 77.82
+          "nodeBytes": 523.3,
+          "tickAllocBytes": 1544.6,
+          "leakBytes": 88.26
         }
       ],
       "mobileTop5": [
@@ -1430,53 +1430,53 @@
           "score": 73.7,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "@angular/core (Signals)",
           "version": "v22.3.0",
           "tag": "Framework Signals + DI",
-          "score": 63.5,
+          "score": 63.6,
           "opsPerSec": 7848,
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
-        },
-        {
-          "engine": "@vue/reactivity",
-          "version": "v3.5.46",
-          "tag": "Balanced Core + EffectScope",
-          "score": 63.1,
-          "opsPerSec": 7224,
-          "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "leakBytes": 38.59
         },
         {
           "engine": "alien-signals",
           "version": "v3.2.1",
           "tag": "Low-level Primitive",
-          "score": 62,
+          "score": 61.6,
           "opsPerSec": 4581,
           "hardCalls": 5,
           "nodeBytes": 251.1,
-          "tickAllocBytes": 120.5,
-          "leakBytes": 24.6
+          "tickAllocBytes": 121.9,
+          "leakBytes": 34.44
         },
         {
-          "engine": "@pravosleva/reactive-engine",
-          "version": "v3.0.6",
-          "tag": "Full-featured Engine + DI",
-          "score": 50.5,
-          "opsPerSec": 8245,
+          "engine": "@vue/reactivity",
+          "version": "v3.5.46",
+          "tag": "Balanced Core + EffectScope",
+          "score": 60.7,
+          "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 615,
-          "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
+        },
+        {
+          "engine": "@preact/signals-core",
+          "version": "v1.14.5",
+          "tag": "Minimalist Signal Primitive",
+          "score": 50.3,
+          "opsPerSec": 4467,
+          "hardCalls": 5,
+          "nodeBytes": 257.5,
+          "tickAllocBytes": 313.4,
+          "leakBytes": 11.84
         }
       ],
       "weights": {
@@ -1514,29 +1514,29 @@
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
-        },
-        {
-          "engine": "@vue/reactivity",
-          "version": "v3.5.46",
-          "tag": "Balanced Core + EffectScope",
-          "score": 73.9,
-          "opsPerSec": 7224,
-          "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "leakBytes": 38.59
         },
         {
           "engine": "@pravosleva/reactive-engine",
           "version": "v3.0.6",
           "tag": "Full-featured Engine + DI",
-          "score": 69.6,
+          "score": 69.5,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
+        },
+        {
+          "engine": "@vue/reactivity",
+          "version": "v3.5.46",
+          "tag": "Balanced Core + EffectScope",
+          "score": 68.8,
+          "opsPerSec": 7224,
+          "hardCalls": 3,
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "$mol ($mol_wire_solo)",
@@ -1545,20 +1545,20 @@
           "score": 64.7,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
           "engine": "alien-signals",
           "version": "v3.2.1",
           "tag": "Low-level Primitive",
-          "score": 61.6,
+          "score": 61.2,
           "opsPerSec": 4581,
           "hardCalls": 5,
           "nodeBytes": 251.1,
-          "tickAllocBytes": 120.5,
-          "leakBytes": 24.6
+          "tickAllocBytes": 121.9,
+          "leakBytes": 34.44
         }
       ],
       "mobileTop5": [
@@ -1571,29 +1571,29 @@
           "hardCalls": 3,
           "nodeBytes": 515.8,
           "tickAllocBytes": 119.4,
-          "leakBytes": 50.79
+          "leakBytes": 38.59
         },
         {
           "engine": "alien-signals",
           "version": "v3.2.1",
           "tag": "Low-level Primitive",
-          "score": 73,
+          "score": 72.5,
           "opsPerSec": 4581,
           "hardCalls": 5,
           "nodeBytes": 251.1,
-          "tickAllocBytes": 120.5,
-          "leakBytes": 24.6
+          "tickAllocBytes": 121.9,
+          "leakBytes": 34.44
         },
         {
           "engine": "@vue/reactivity",
           "version": "v3.5.46",
           "tag": "Balanced Core + EffectScope",
-          "score": 72.8,
+          "score": 67,
           "opsPerSec": 7224,
           "hardCalls": 3,
-          "nodeBytes": 330.2,
-          "tickAllocBytes": 183.4,
-          "leakBytes": 18.96
+          "nodeBytes": 326.5,
+          "tickAllocBytes": 247.4,
+          "leakBytes": 23.4
         },
         {
           "engine": "$mol ($mol_wire_solo)",
@@ -1602,8 +1602,8 @@
           "score": 59.6,
           "opsPerSec": 6087,
           "hardCalls": 3,
-          "nodeBytes": 367.8,
-          "tickAllocBytes": 581.5,
+          "nodeBytes": 368,
+          "tickAllocBytes": 582.8,
           "leakBytes": 0
         },
         {
@@ -1613,9 +1613,9 @@
           "score": 56.9,
           "opsPerSec": 8245,
           "hardCalls": 3,
-          "nodeBytes": 615,
+          "nodeBytes": 615.2,
           "tickAllocBytes": 487.5,
-          "leakBytes": 24.34
+          "leakBytes": 34.81
         }
       ],
       "weights": {
