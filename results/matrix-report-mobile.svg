@@ -52,17 +52,17 @@
     <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="103" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="103" width="103" height="9" rx="3" fill="#3b82f6" />
-    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">80.4</text>
+    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">80.5</text>
     <text x="34" y="136" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="127" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="127" width="97" height="9" rx="3" fill="#475569" />
-    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.4</text>
+    <rect x="424" y="127" width="94" height="9" rx="3" fill="#475569" />
+    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">73.7</text>
     <text x="34" y="160" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="160" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="151" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="151" width="93" height="9" rx="3" fill="#475569" />
-    <text x="606" y="160" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">72.7</text>
+    <rect x="424" y="151" width="90" height="9" rx="3" fill="#475569" />
+    <text x="606" y="160" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.3</text>
     <line x1="34" y1="174" x2="606" y2="174" stroke="#21262d" stroke-width="1" stroke-dasharray="4 3" />
     <rect x="37" y="181" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="41.5" cy="191.8" r="0.8" fill="#10b981" />
@@ -93,15 +93,15 @@
     <rect x="424" y="229" width="94" height="9" rx="3" fill="#10b981" />
     <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">73.3</text>
     <text x="34" y="262" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="253" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="253" width="89" height="9" rx="3" fill="#475569" />
-    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">69.8</text>
+    <rect x="424" y="253" width="88" height="9" rx="3" fill="#475569" />
+    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">68.9</text>
     <text x="34" y="286" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="286" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="277" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="277" width="88" height="9" rx="3" fill="#475569" />
-    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">68.9</text>
+    <rect x="424" y="277" width="86" height="9" rx="3" fill="#475569" />
+    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">67.4</text>
   </g>
   <g transform="translate(0, 454)">
     <rect x="20" y="0" width="600" height="304" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -133,15 +133,15 @@
     <rect x="391.4" y="84" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="401.4" y="91" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 20%</text>
     <text x="34" y="112" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="103" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="103" width="108" height="9" rx="3" fill="#3b82f6" />
-    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">84.0</text>
+    <rect x="424" y="103" width="106" height="9" rx="3" fill="#3b82f6" />
+    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">82.7</text>
     <text x="34" y="136" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
+    <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="127" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="127" width="106" height="9" rx="3" fill="#475569" />
-    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">82.6</text>
+    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">82.7</text>
     <text x="34" y="160" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="160" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.6</text>
     <rect x="424" y="151" width="128" height="9" rx="3" fill="#21262d" />
@@ -173,10 +173,10 @@
     <rect x="397.2" y="210" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="407.2" y="217" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 10%</text>
     <text x="34" y="238" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="229" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="229" width="102" height="9" rx="3" fill="#10b981" />
-    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">79.5</text>
+    <rect x="424" y="229" width="100" height="9" rx="3" fill="#10b981" />
+    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">78.5</text>
     <text x="34" y="262" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="253" width="128" height="9" rx="3" fill="#21262d" />
@@ -185,8 +185,8 @@
     <text x="34" y="286" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="286" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="277" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="277" width="89" height="9" rx="3" fill="#475569" />
-    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">69.9</text>
+    <rect x="424" y="277" width="88" height="9" rx="3" fill="#475569" />
+    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">68.4</text>
   </g>
   <g transform="translate(0, 774)">
     <rect x="20" y="0" width="600" height="304" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -218,10 +218,10 @@
     <rect x="391.4" y="84" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="401.4" y="91" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 15%</text>
     <text x="34" y="112" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="103" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="103" width="105" height="9" rx="3" fill="#3b82f6" />
-    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">82.2</text>
+    <rect x="424" y="103" width="104" height="9" rx="3" fill="#3b82f6" />
+    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">81.3</text>
     <text x="34" y="136" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="127" width="128" height="9" rx="3" fill="#21262d" />
@@ -258,20 +258,20 @@
     <rect x="403" y="210" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="413" y="217" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="34" y="238" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="229" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="229" width="99" height="9" rx="3" fill="#10b981" />
-    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">77.4</text>
+    <rect x="424" y="229" width="98" height="9" rx="3" fill="#10b981" />
+    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">76.8</text>
     <text x="34" y="262" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="253" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="253" width="78" height="9" rx="3" fill="#475569" />
-    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">61.1</text>
+    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">61.2</text>
     <text x="34" y="286" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="286" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="277" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="277" width="77" height="9" rx="3" fill="#475569" />
-    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">59.8</text>
+    <rect x="424" y="277" width="75" height="9" rx="3" fill="#475569" />
+    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">58.9</text>
   </g>
   <g transform="translate(0, 1094)">
     <rect x="20" y="0" width="600" height="304" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -303,15 +303,15 @@
     <rect x="397.20000000000005" y="84" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="407.20000000000005" y="91" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 10%</text>
     <text x="34" y="112" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="103" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="103" width="103" height="9" rx="3" fill="#3b82f6" />
-    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">80.7</text>
+    <rect x="424" y="103" width="102" height="9" rx="3" fill="#3b82f6" />
+    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">79.4</text>
     <text x="34" y="136" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="127" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="127" width="99" height="9" rx="3" fill="#475569" />
-    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">77.1</text>
+    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">77.2</text>
     <text x="34" y="160" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="160" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.6</text>
     <rect x="424" y="151" width="128" height="9" rx="3" fill="#21262d" />
@@ -343,10 +343,10 @@
     <rect x="403" y="210" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="413" y="217" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="34" y="238" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="229" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="229" width="98" height="9" rx="3" fill="#10b981" />
-    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">76.4</text>
+    <rect x="424" y="229" width="97" height="9" rx="3" fill="#10b981" />
+    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.4</text>
     <text x="34" y="262" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="253" width="128" height="9" rx="3" fill="#21262d" />
@@ -355,8 +355,8 @@
     <text x="34" y="286" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="286" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="277" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="277" width="82" height="9" rx="3" fill="#475569" />
-    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">64.4</text>
+    <rect x="424" y="277" width="81" height="9" rx="3" fill="#475569" />
+    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">63.0</text>
   </g>
   <g transform="translate(0, 1414)">
     <rect x="20" y="0" width="600" height="304" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -391,17 +391,17 @@
     <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="103" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="103" width="109" height="9" rx="3" fill="#3b82f6" />
-    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">85.1</text>
+    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">85.2</text>
     <text x="34" y="136" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="127" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="127" width="94" height="9" rx="3" fill="#475569" />
-    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">73.8</text>
+    <rect x="424" y="127" width="91" height="9" rx="3" fill="#475569" />
+    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.9</text>
     <text x="34" y="160" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="60" y="160" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="160" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="151" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="151" width="85" height="9" rx="3" fill="#475569" />
-    <text x="606" y="160" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">66.4</text>
+    <rect x="424" y="151" width="83" height="9" rx="3" fill="#475569" />
+    <text x="606" y="160" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">64.5</text>
     <line x1="34" y1="174" x2="606" y2="174" stroke="#21262d" stroke-width="1" stroke-dasharray="4 3" />
     <rect x="37" y="181" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="41.5" cy="191.8" r="0.8" fill="#10b981" />
@@ -430,17 +430,17 @@
     <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="229" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="229" width="100" height="9" rx="3" fill="#10b981" />
-    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">77.9</text>
+    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">78.0</text>
     <text x="34" y="262" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">alien-signals v3.2.1</text>
     <rect x="424" y="253" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="253" width="92" height="9" rx="3" fill="#475569" />
-    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">71.8</text>
+    <rect x="424" y="253" width="91" height="9" rx="3" fill="#475569" />
+    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">71.2</text>
     <text x="34" y="286" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="286" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="277" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="277" width="90" height="9" rx="3" fill="#475569" />
-    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.0</text>
+    <rect x="424" y="277" width="87" height="9" rx="3" fill="#475569" />
+    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">68.0</text>
   </g>
   <g transform="translate(0, 1734)">
     <rect x="20" y="0" width="600" height="304" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -472,20 +472,20 @@
     <rect x="391.40000000000003" y="84" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="401.40000000000003" y="91" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="34" y="112" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@vue/reactivity v3.5.46</text>
+    <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="103" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="103" width="104" height="9" rx="3" fill="#3b82f6" />
-    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">80.9</text>
+    <rect x="424" y="103" width="103" height="9" rx="3" fill="#3b82f6" />
+    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">80.1</text>
     <text x="34" y="136" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
+    <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="127" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="127" width="102" height="9" rx="3" fill="#475569" />
-    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">80.0</text>
+    <rect x="424" y="127" width="100" height="9" rx="3" fill="#475569" />
+    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">78.4</text>
     <text x="34" y="160" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="60" y="160" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="160" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="151" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="151" width="99" height="9" rx="3" fill="#475569" />
-    <text x="606" y="160" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">77.0</text>
+    <rect x="424" y="151" width="96" height="9" rx="3" fill="#475569" />
+    <text x="606" y="160" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.3</text>
     <line x1="34" y1="174" x2="606" y2="174" stroke="#21262d" stroke-width="1" stroke-dasharray="4 3" />
     <rect x="37" y="181" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="41.5" cy="191.8" r="0.8" fill="#10b981" />
@@ -511,20 +511,20 @@
     <rect x="391.40000000000003" y="210" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="401.40000000000003" y="217" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="34" y="238" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@vue/reactivity v3.5.46</text>
+    <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">alien-signals v3.2.1</text>
     <rect x="424" y="229" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="229" width="97" height="9" rx="3" fill="#10b981" />
-    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.8</text>
+    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.4</text>
     <text x="34" y="262" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">alien-signals v3.2.1</text>
+    <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="253" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="253" width="97" height="9" rx="3" fill="#475569" />
-    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.8</text>
+    <rect x="424" y="253" width="95" height="9" rx="3" fill="#475569" />
+    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">74.4</text>
     <text x="34" y="286" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="286" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="277" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="277" width="90" height="9" rx="3" fill="#475569" />
-    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.2</text>
+    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.3</text>
   </g>
   <g transform="translate(0, 2054)">
     <rect x="20" y="0" width="600" height="304" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -558,12 +558,12 @@
     <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="103" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="103" width="114" height="9" rx="3" fill="#3b82f6" />
-    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">89.2</text>
+    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">89.3</text>
     <text x="34" y="136" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="127" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="127" width="98" height="9" rx="3" fill="#475569" />
-    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">76.9</text>
+    <rect x="424" y="127" width="95" height="9" rx="3" fill="#475569" />
+    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">74.5</text>
     <text x="34" y="160" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="160" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.6</text>
     <rect x="424" y="151" width="128" height="9" rx="3" fill="#21262d" />
@@ -601,13 +601,13 @@
     <text x="34" y="262" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="253" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="253" width="96" height="9" rx="3" fill="#475569" />
-    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">74.9</text>
+    <rect x="424" y="253" width="94" height="9" rx="3" fill="#475569" />
+    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">73.4</text>
     <text x="34" y="286" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="286" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">alien-signals v3.2.1</text>
     <rect x="424" y="277" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="277" width="93" height="9" rx="3" fill="#475569" />
-    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">72.7</text>
+    <rect x="424" y="277" width="92" height="9" rx="3" fill="#475569" />
+    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">72.2</text>
   </g>
   <g transform="translate(0, 2374)">
     <rect x="20" y="0" width="600" height="304" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -639,15 +639,15 @@
     <rect x="397.20000000000005" y="84" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="407.20000000000005" y="91" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 10%</text>
     <text x="34" y="112" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="103" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="103" width="105" height="9" rx="3" fill="#3b82f6" />
-    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">82.0</text>
+    <rect x="424" y="103" width="103" height="9" rx="3" fill="#3b82f6" />
+    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">80.7</text>
     <text x="34" y="136" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="127" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="127" width="89" height="9" rx="3" fill="#475569" />
-    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">69.9</text>
+    <rect x="424" y="127" width="90" height="9" rx="3" fill="#475569" />
+    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.0</text>
     <text x="34" y="160" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="160" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.6</text>
     <rect x="424" y="151" width="128" height="9" rx="3" fill="#21262d" />
@@ -679,20 +679,20 @@
     <rect x="397.2" y="210" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="407.2" y="217" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="34" y="238" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="229" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="229" width="97" height="9" rx="3" fill="#10b981" />
-    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.9</text>
+    <rect x="424" y="229" width="96" height="9" rx="3" fill="#10b981" />
+    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.3</text>
     <text x="34" y="262" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="253" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="253" width="78" height="9" rx="3" fill="#475569" />
-    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">61.1</text>
+    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">61.2</text>
     <text x="34" y="286" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="286" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="277" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="277" width="78" height="9" rx="3" fill="#475569" />
-    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">60.6</text>
+    <rect x="424" y="277" width="76" height="9" rx="3" fill="#475569" />
+    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">59.6</text>
   </g>
   <g transform="translate(0, 2694)">
     <rect x="20" y="0" width="600" height="304" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -724,10 +724,10 @@
     <rect x="397.2" y="84" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="407.2" y="91" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 10%</text>
     <text x="34" y="112" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="103" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="103" width="102" height="9" rx="3" fill="#3b82f6" />
-    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">79.5</text>
+    <rect x="424" y="103" width="100" height="9" rx="3" fill="#3b82f6" />
+    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">78.5</text>
     <text x="34" y="136" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="127" width="128" height="9" rx="3" fill="#21262d" />
@@ -736,8 +736,8 @@
     <text x="34" y="160" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="160" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="151" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="151" width="83" height="9" rx="3" fill="#475569" />
-    <text x="606" y="160" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">65.1</text>
+    <rect x="424" y="151" width="82" height="9" rx="3" fill="#475569" />
+    <text x="606" y="160" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">63.7</text>
     <line x1="34" y1="174" x2="606" y2="174" stroke="#21262d" stroke-width="1" stroke-dasharray="4 3" />
     <rect x="37" y="181" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="41.5" cy="191.8" r="0.8" fill="#10b981" />
@@ -764,20 +764,20 @@
     <rect x="397.2" y="210" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="407.2" y="217" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="34" y="238" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1855</text>
+    <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol ($mol_wire_solo) v1.0.1859</text>
     <rect x="424" y="229" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="229" width="95" height="9" rx="3" fill="#10b981" />
-    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">74.3</text>
+    <rect x="424" y="229" width="94" height="9" rx="3" fill="#10b981" />
+    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">73.7</text>
     <text x="34" y="262" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
+    <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="253" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="253" width="82" height="9" rx="3" fill="#475569" />
-    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">64.1</text>
+    <rect x="424" y="253" width="81" height="9" rx="3" fill="#475569" />
+    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">63.5</text>
     <text x="34" y="286" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="60" y="286" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core (Signals) v22.3.0</text>
+    <text x="60" y="286" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="277" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="277" width="81" height="9" rx="3" fill="#475569" />
-    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">63.5</text>
+    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">63.1</text>
   </g>
   <g transform="translate(0, 3014)">
     <rect x="20" y="0" width="600" height="304" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -811,12 +811,12 @@
     <text x="60" y="112" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="103" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="103" width="114" height="9" rx="3" fill="#3b82f6" />
-    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">89.0</text>
+    <text x="606" y="112" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">89.1</text>
     <text x="34" y="136" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="60" y="136" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="127" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="127" width="98" height="9" rx="3" fill="#475569" />
-    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">76.8</text>
+    <rect x="424" y="127" width="95" height="9" rx="3" fill="#475569" />
+    <text x="606" y="136" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">73.9</text>
     <text x="34" y="160" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="60" y="160" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.6</text>
     <rect x="424" y="151" width="128" height="9" rx="3" fill="#21262d" />
@@ -850,18 +850,18 @@
     <text x="60" y="238" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core (Signals) v22.3.0</text>
     <rect x="424" y="229" width="128" height="9" rx="3" fill="#21262d" />
     <rect x="424" y="229" width="106" height="9" rx="3" fill="#10b981" />
-    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">82.8</text>
+    <text x="606" y="238" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">82.9</text>
     <text x="34" y="262" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
+    <text x="60" y="262" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">alien-signals v3.2.1</text>
     <rect x="424" y="253" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="253" width="96" height="9" rx="3" fill="#475569" />
-    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">74.7</text>
+    <rect x="424" y="253" width="93" height="9" rx="3" fill="#475569" />
+    <text x="606" y="262" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">73.0</text>
     <text x="34" y="286" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="60" y="286" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">alien-signals v3.2.1</text>
+    <text x="60" y="286" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="424" y="277" width="128" height="9" rx="3" fill="#21262d" />
-    <rect x="424" y="277" width="94" height="9" rx="3" fill="#475569" />
-    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">73.6</text>
+    <rect x="424" y="277" width="93" height="9" rx="3" fill="#475569" />
+    <text x="606" y="286" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">72.8</text>
   </g>
-  <text x="20" y="3362" fill="#6e7681" font-family="'DejaVu Sans Mono', monospace" font-size="10.5">Generated: 2026-11-30T01:26:22.480Z</text>
+  <text x="20" y="3362" fill="#6e7681" font-family="'DejaVu Sans Mono', monospace" font-size="10.5">Generated: 2026-11-30T01:37:20.858Z</text>
   <text x="20" y="3380" fill="#6e7681" font-family="'DejaVu Sans Mono', monospace" font-size="10.5">Score: 0..100 weighted index (Speed, SmartGraph, NodeMem, TickMem, Leak, Isolation, DX)</text>
 </svg>
