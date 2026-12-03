@@ -249,6 +249,24 @@ const ENGINE_CAPABILITIES = {
     rationale:
       'Изоляция подграфов и каскадная очистка через `$effect.root()`, автоматический батчинг с `flushSync()` и глубокий реактивный `Proxy` в `$state()` из коробки. В автономном ядре рун без SvelteKit отсутствуют DI, кастомный `equals` и `resource()`.',
   },
+  'lite-signal (@zakkster/lite-signal)': {
+    tag: 'Fixed-Pool Zero-GC Primitive',
+    isolationFlags: {
+      scopedContainer: 1,     // createRegistry() — изолированный пул узлов и связей
+      noGlobalSingletons: 1,  // полная изоляция при использовании createRegistry()
+      snapshotHydration: 0,   // отсутствует
+      cascadeDispose: 1,      // registry.destroy() / registry.dispose()
+    },
+    ergonomicsFlags: {
+      builtInDi: 0,           // отсутствует
+      customEquals: 1,        // опция { equals } в signal() и computed()
+      batchingSupport: 1,     // синхронный batch()
+      asyncPrimitive: 0,      // отсутствует
+      deepReactive: 0,        // только атомарные сигналы (без Proxy)
+    },
+    rationale:
+      'Изоляция и очистка подграфа через `createRegistry()` + `destroy()`, поддержка `{ equals }` в `signal`/`computed` и синхронный `batch()`. В ядре отсутствуют DI, SSR-снимки, `resource()` и глубокий Proxy.',
+  },
 }
 // --
 
