@@ -471,7 +471,9 @@ class MatrixAdvisorService extends AbstractService {
         nodeMem: (minNode / Math.max(e.nodeBytes, 1)) * 100,
         tickMem: (minTick / Math.max(e.tickAllocBytes, 1)) * 100,
         // Плавная шкала утечек: <= 15 B/cyc ~ 90-100 баллов, > 400 B/cyc ~ штраф
-        leak: e.leakBytes <= 1 ? 100 : Math.min(100, (1 / e.leakBytes) * 100),
+        // leak: e.leakBytes <= 1 ? 100 : Math.min(100, (1 / e.leakBytes) * 100),
+        // Плавная шкала утечек: 0 B -> 100, 25 B -> 50, > 120 B -> < 17 баллов
+        leak: e.leakBytes <= 0 ? 100 : 100 / (1 + e.leakBytes / 25),
         isolation: e.isolation,
         ergonomics: e.ergonomics,
       },
@@ -502,6 +504,7 @@ class MatrixAdvisorService extends AbstractService {
             nodeBytes: e.nodeBytes,
             tickAllocBytes: e.tickAllocBytes,
             leakBytes: e.leakBytes,
+            norm: e.norm,
           }
         })
         .sort((a, b) => b.score - a.score)

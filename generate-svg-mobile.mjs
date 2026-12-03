@@ -155,8 +155,47 @@ const renderWeightsStrip = (weightsObj, x, y, totalWidth) => {
   return [...segments, ...badges].join('\n')
 }
 
+const formatShortEngineLabel = (engine, version) => {
+  const shortName = engine
+    .replace('lite-signal (@zakkster/lite-signal)', 'lite-signal')
+    .replace('SolidJS 2 (@solidjs/signals)', 'SolidJS 2')
+    .replace('Reatom (@reatom/core)', 'Reatom')
+    .replace('@angular/core (Signals)', '@angular/core')
+    .replace('$mol ($mol_wire_solo)', '$mol_wire')
+  return `${shortName} ${version}`.trim()
+}
+
+const renderStackedScoreBar = (item, weightsObj, x, y, barMax, fallbackFill, clipId) => {
+  const bgRect = `    <rect x="${x}" y="${y}" width="${barMax}" height="9" rx="4.5" fill="#21262d" />`
+  if (!item.norm || !weightsObj) {
+    const barW = Math.max(8, Math.round((item.score / 100) * barMax))
+    return [
+      bgRect,
+      `    <rect x="${x}" y="${y}" width="${barW}" height="9" rx="4.5" fill="${fallbackFill}" />`,
+    ].join('\n')
+  }
+
+  let cursorX = x
+  const segments = CRITERIA_META.map((crit) => {
+    const contribution = (Number(item.norm[crit.key] ?? 0) * Number(weightsObj[crit.key] ?? 0)) / 100
+    const segW = contribution * barMax
+    if (segW < 0.5) return ''
+    const rect = `    <rect x="${cursorX.toFixed(1)}" y="${y}" width="${segW.toFixed(1)}" height="9" fill="${crit.color}" />`
+    cursorX += segW
+    return rect
+  }).filter(Boolean)
+
+  return [
+    bgRect,
+    `    <defs><clipPath id="${clipId}"><rect x="${x}" y="${y}" width="${barMax}" height="9" rx="4.5" /></clipPath></defs>`,
+    `    <g clip-path="url(#${clipId})">`,
+    ...segments,
+    `    </g>`,
+  ].join('\n')
+}
+
 // Рендер вертикального Top-3 блока для одного профиля (Desktop или Mobile)
-const renderProfileTop3 = (list, x, startY, width, accentColor) =>
+const renderProfileTop3 = (list, weightsObj, x, startY, width, accentColor, idPrefix) =>
   list
     .slice(0, 3)
     .map((item, idx) => {
@@ -165,18 +204,27 @@ const renderProfileTop3 = (list, x, startY, width, accentColor) =>
       const rankColor = isFirst ? accentColor : '#8b949e'
       const textColor = isFirst ? '#f0f6fc' : '#c9d1d9'
       const weight = isFirst ? '700' : '500'
-      const barMax = 128
-      const barW = Math.max(8, Math.round((item.score / 100) * barMax))
+      const barMax = 96
+      const barX = x + width - barMax - 50
       const barFill = isFirst ? accentColor : '#475569'
-      const label = `${item.engine} ${item.version}`.trim()
+      const label = formatShortEngineLabel(item.engine, item.version)
+
+      const second = list[1]
+      const delta = isFirst && second ? Number((item.score - second.score).toFixed(1)) : 0
+      const deltaBadge =
+        isFirst && delta > 0
+          ? `    <text x="${barX - 7}" y="${y}" text-anchor="end" fill="${accentColor}" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+${delta.toFixed(1)}</text>`
+          : ''
 
       return [
         `    <text x="${x}" y="${y}" fill="${rankColor}" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#${idx + 1}</text>`,
         `    <text x="${x + 26}" y="${y}" fill="${textColor}" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="${weight}">${escapeXml(label)}</text>`,
-        `    <rect x="${x + width - barMax - 54}" y="${y - 9}" width="${barMax}" height="9" rx="3" fill="#21262d" />`,
-        `    <rect x="${x + width - barMax - 54}" y="${y - 9}" width="${barW}" height="9" rx="3" fill="${barFill}" />`,
+        deltaBadge,
+        renderStackedScoreBar(item, weightsObj, barX, y - 9, barMax, barFill, `${idPrefix}-${idx}`),
         `    <text x="${x + width}" y="${y}" text-anchor="end" fill="${rankColor}" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">${item.score.toFixed(1)}</text>`,
-      ].join('\n')
+      ]
+        .filter(Boolean)
+        .join('\n')
     })
     .join('\n')
 
@@ -215,14 +263,14 @@ const svgOutputComputed = engine.computed(() => {
         renderLaptopIcon(contentX, 65),
         `    <text x="${contentX + 22}" y="66" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="11" font-weight="700">DESKTOP / LAPTOP</text>`,
         renderWeightsStrip(weights.desktop, contentX, 73, contentWidth),
-        renderProfileTop3(sc.desktopTop5, contentX, 112, contentWidth, '#3b82f6'),
+        renderProfileTop3(sc.desktopTop5, weights.desktop, contentX, 112, contentWidth, '#3b82f6', `m-${sc.id}-d`),
         // Разделитель профилей
         `    <line x1="${contentX}" y1="174" x2="${contentX + contentWidth}" y2="174" stroke="#21262d" stroke-width="1" stroke-dasharray="4 3" />`,
         // Секция Mobile
         renderMobileIcon(contentX, 191),
         `    <text x="${contentX + 22}" y="192" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="11" font-weight="700">MOBILE / LOW-RAM</text>`,
         renderWeightsStrip(weights.mobile, contentX, 199, contentWidth),
-        renderProfileTop3(sc.mobileTop5, contentX, 238, contentWidth, '#10b981'),
+        renderProfileTop3(sc.mobileTop5, weights.mobile, contentX, 238, contentWidth, '#10b981', `m-${sc.id}-m`),
         `  </g>`,
       ].join('\n')
     })
