@@ -23,6 +23,7 @@ const escapeXml = (str) =>
 // Конфигурация цветов и подписей для 7 критериев
 const CRITERIA_META = [
   { key: 'speed', label: 'Speed', short: 'Spd', color: '#38bdf8' },
+  { key: 'frame', label: 'Frame', short: 'Frm', color: '#a855f7' },
   { key: 'smartGraph', label: 'SmartGraph', short: 'Grp', color: '#818cf8' },
   { key: 'nodeMem', label: 'NodeMem', short: 'Node', color: '#f43f5e' },
   { key: 'tickMem', label: 'TickMem', short: 'Tick', color: '#fb923c' },

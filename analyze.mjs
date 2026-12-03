@@ -22,6 +22,8 @@ const DEFAULT_COLLIDER_URL =
   'https://raw.githubusercontent.com/pravosleva/mol-collider-benchmark/refs/heads/master/results/last-benchmark.json'
 const DEFAULT_MEMORY_URL =
   'https://raw.githubusercontent.com/pravosleva/reactive-memory-benchmark/refs/heads/master/results/last-benchmark.json'
+const DEFAULT_DIAMOND_URL =
+  'https://raw.githubusercontent.com/pravosleva/reactive-diamond-benchmark/refs/heads/master/results/last-benchmark.json'
 
 async function loadJsonSource(localPathEnv, urlEnv, fallbackUrl) {
   if (localPathEnv) {
@@ -304,8 +306,8 @@ const SCENARIOS = [
     description:
       'Поток координат pan/zoom, фильтрация видимых маркеров по bbox без перерисовки неизменных точек, динамическое открытие/закрытие карточек объектов.',
     weights: {
-      desktop: { speed: 0.25, smartGraph: 0.25, nodeMem: 0.05, tickMem: 0.20, leak: 0.15, isolation: 0.05, ergonomics: 0.05 },
-      mobile: { speed: 0.15, smartGraph: 0.20, nodeMem: 0.20, tickMem: 0.25, leak: 0.15, isolation: 0.00, ergonomics: 0.05 },
+      desktop: { speed: 0.20, frame: 0.15, smartGraph: 0.20, nodeMem: 0.05, tickMem: 0.15, leak: 0.15, isolation: 0.05, ergonomics: 0.05 },
+      mobile:  { speed: 0.10, frame: 0.15, smartGraph: 0.15, nodeMem: 0.20, tickMem: 0.20, leak: 0.15, isolation: 0.00, ergonomics: 0.05 },
     },
   },
   {
@@ -314,8 +316,8 @@ const SCENARIOS = [
     description:
       'Сложные графы зависимых полей, ленивое отсечение неактивных шагов мастера, асинхронные статусы загрузки файлов и очистка при смене шага.',
     weights: {
-      desktop: { speed: 0.20, smartGraph: 0.30, nodeMem: 0.05, tickMem: 0.05, leak: 0.10, isolation: 0.10, ergonomics: 0.20 },
-      mobile: { speed: 0.15, smartGraph: 0.25, nodeMem: 0.20, tickMem: 0.10, leak: 0.15, isolation: 0.05, ergonomics: 0.10 },
+      desktop: { speed: 0.15, frame: 0.10, smartGraph: 0.25, nodeMem: 0.05, tickMem: 0.05, leak: 0.10, isolation: 0.10, ergonomics: 0.20 },
+      mobile:  { speed: 0.10, frame: 0.10, smartGraph: 0.20, nodeMem: 0.20, tickMem: 0.10, leak: 0.15, isolation: 0.05, ergonomics: 0.10 },
     },
   },
   {
@@ -324,8 +326,8 @@ const SCENARIOS = [
     description:
       'Несколько независимых модулей на одной странице, строгая изоляция сторов без конфликтов глобального состояния и полное уничтожение модуля при уходе.',
     weights: {
-      desktop: { speed: 0.15, smartGraph: 0.15, nodeMem: 0.05, tickMem: 0.05, leak: 0.20, isolation: 0.25, ergonomics: 0.15 },
-      mobile: { speed: 0.10, smartGraph: 0.10, nodeMem: 0.25, tickMem: 0.10, leak: 0.25, isolation: 0.15, ergonomics: 0.05 },
+      desktop: { speed: 0.15, frame: 0.05, smartGraph: 0.15, nodeMem: 0.05, tickMem: 0.05, leak: 0.15, isolation: 0.25, ergonomics: 0.15 },
+      mobile:  { speed: 0.10, frame: 0.05, smartGraph: 0.10, nodeMem: 0.25, tickMem: 0.10, leak: 0.20, isolation: 0.15, ergonomics: 0.05 },
     },
   },
   {
@@ -334,18 +336,18 @@ const SCENARIOS = [
     description:
       'Создание изолированного графа на каждый HTTP-запрос, быстрая гидратация и гарантированное освобождение памяти после отправки HTML.',
     weights: {
-      desktop: { speed: 0.20, smartGraph: 0.15, nodeMem: 0.10, tickMem: 0.05, leak: 0.15, isolation: 0.25, ergonomics: 0.10 },
-      mobile: { speed: 0.15, smartGraph: 0.10, nodeMem: 0.25, tickMem: 0.10, leak: 0.20, isolation: 0.15, ergonomics: 0.05 },
+      desktop: { speed: 0.20, frame: 0.00, smartGraph: 0.15, nodeMem: 0.10, tickMem: 0.05, leak: 0.15, isolation: 0.25, ergonomics: 0.10 },
+      mobile:  { speed: 0.15, frame: 0.00, smartGraph: 0.10, nodeMem: 0.25, tickMem: 0.10, leak: 0.20, isolation: 0.15, ergonomics: 0.05 },
     },
   },
   {
     id: 'realtime-telemetry',
     title: '5. Реалтайм-дашборды и стриминг (WebSocket, графики, тикеры)',
     description:
-      'Десятки обновлений в секунду: критично отсутствие микрофризов от Minor GC (минимальный Tick Alloc) и пакетное слияние изменений.',
+      'Десятки обновлений в секунду: критично отсутствие микрофризов от Minor GC (минимальный Tick Alloc), быстрый одиночный кадр и пакетное слияние изменений.',
     weights: {
-      desktop: { speed: 0.30, smartGraph: 0.15, nodeMem: 0.05, tickMem: 0.30, leak: 0.10, isolation: 0.05, ergonomics: 0.05 },
-      mobile: { speed: 0.20, smartGraph: 0.10, nodeMem: 0.20, tickMem: 0.35, leak: 0.10, isolation: 0.00, ergonomics: 0.05 },
+      desktop: { speed: 0.20, frame: 0.20, smartGraph: 0.15, nodeMem: 0.05, tickMem: 0.20, leak: 0.10, isolation: 0.05, ergonomics: 0.05 },
+      mobile:  { speed: 0.15, frame: 0.20, smartGraph: 0.10, nodeMem: 0.15, tickMem: 0.25, leak: 0.10, isolation: 0.00, ergonomics: 0.05 },
     },
   },
   {
@@ -354,18 +356,18 @@ const SCENARIOS = [
     description:
       'Десятки тысяч одновременно живущих узлов с перекрёстными зависимостями: решает минимальный вес узла и ленивый пересчёт только видимых ячеек.',
     weights: {
-      desktop: { speed: 0.25, smartGraph: 0.25, nodeMem: 0.25, tickMem: 0.10, leak: 0.05, isolation: 0.05, ergonomics: 0.05 },
-      mobile: { speed: 0.15, smartGraph: 0.15, nodeMem: 0.45, tickMem: 0.15, leak: 0.05, isolation: 0.00, ergonomics: 0.05 },
+      desktop: { speed: 0.20, frame: 0.10, smartGraph: 0.20, nodeMem: 0.25, tickMem: 0.10, leak: 0.05, isolation: 0.05, ergonomics: 0.05 },
+      mobile:  { speed: 0.10, frame: 0.10, smartGraph: 0.15, nodeMem: 0.40, tickMem: 0.15, leak: 0.05, isolation: 0.00, ergonomics: 0.05 },
     },
   },
   {
     id: 'canvas-node-editor',
     title: '7. Графические и node-based редакторы (Miro, Figma, конструкторы схем)',
     description:
-      'Перетаскивание групп связанных блоков 60–120 FPS: критичен нулевой мусор при drag-and-drop (Tick Alloc) и локальный пересчёт только затронутых связей.',
+      'Перетаскивание групп связанных блоков 60–120 FPS: критичен нулевой мусор при drag-and-drop (Tick Alloc), минимальный Frame Score и локальный пересчёт связей.',
     weights: {
-      desktop: { speed: 0.25, smartGraph: 0.25, nodeMem: 0.05, tickMem: 0.30, leak: 0.05, isolation: 0.00, ergonomics: 0.10 },
-      mobile: { speed: 0.15, smartGraph: 0.20, nodeMem: 0.20, tickMem: 0.35, leak: 0.05, isolation: 0.00, ergonomics: 0.05 },
+      desktop: { speed: 0.20, frame: 0.20, smartGraph: 0.20, nodeMem: 0.05, tickMem: 0.20, leak: 0.05, isolation: 0.00, ergonomics: 0.10 },
+      mobile:  { speed: 0.10, frame: 0.20, smartGraph: 0.15, nodeMem: 0.20, tickMem: 0.25, leak: 0.05, isolation: 0.00, ergonomics: 0.05 },
     },
   },
   {
@@ -374,26 +376,28 @@ const SCENARIOS = [
     description:
       'Многочасовая работа без перезагрузки вкладки, массовое слияние пакетов синхронизации при появлении сети и строгая защита от утечек памяти (Leak).',
     weights: {
-      desktop: { speed: 0.20, smartGraph: 0.20, nodeMem: 0.05, tickMem: 0.10, leak: 0.25, isolation: 0.10, ergonomics: 0.10 },
-      mobile: { speed: 0.10, smartGraph: 0.15, nodeMem: 0.25, tickMem: 0.15, leak: 0.25, isolation: 0.05, ergonomics: 0.05 },
+      desktop: { speed: 0.20, frame: 0.05, smartGraph: 0.20, nodeMem: 0.05, tickMem: 0.10, leak: 0.20, isolation: 0.10, ergonomics: 0.10 },
+      mobile:  { speed: 0.10, frame: 0.05, smartGraph: 0.15, nodeMem: 0.25, tickMem: 0.15, leak: 0.20, isolation: 0.05, ergonomics: 0.05 },
     },
   },
   {
     id: 'messenger-chat-rooms',
     title: '9. Мессенджер с множеством чат-комнат (треды, непрочитанные, кэш истории)',
-    description: 'Тысячи сообщений и десятки активных комнат в памяти, мгновенное переключение чатов без утечек (Leak), фоновый пересчёт счётчиков непрочитанных и статусов онлайн.',
+    description:
+      'Тысячи сообщений и десятки активных комнат в памяти, мгновенное переключение чатов без утечек (Leak), фоновый пересчёт счётчиков непрочитанных и статусов онлайн.',
     weights: {
-      desktop: { speed: 0.15, smartGraph: 0.20, nodeMem: 0.20, tickMem: 0.10, leak: 0.20, isolation: 0.05, ergonomics: 0.10 },
-      mobile:  { speed: 0.10, smartGraph: 0.15, nodeMem: 0.30, tickMem: 0.15, leak: 0.20, isolation: 0.05, ergonomics: 0.05 },
+      desktop: { speed: 0.15, frame: 0.10, smartGraph: 0.15, nodeMem: 0.20, tickMem: 0.10, leak: 0.15, isolation: 0.05, ergonomics: 0.10 },
+      mobile:  { speed: 0.10, frame: 0.10, smartGraph: 0.10, nodeMem: 0.30, tickMem: 0.15, leak: 0.15, isolation: 0.05, ergonomics: 0.05 },
     },
   },
   {
     id: 'trading-charts-terminal',
     title: '10. Инвестиционное приложение и трейдинг (поток котировок и графики)',
-    description: 'Десятки одновременно открытых графиков, стакан заявок (order book) и индикаторы в реальном времени: критичен минимум мусора на тик (Tick Alloc) и отсечение скрытых вкладок.',
+    description:
+      'Десятки одновременно открытых графиков, стакан заявок (order book) и индикаторы в реальном времени: критичен минимум мусора на тик (Tick Alloc) и быстрый кадр.',
     weights: {
-      desktop: { speed: 0.30, smartGraph: 0.20, nodeMem: 0.05, tickMem: 0.30, leak: 0.05, isolation: 0.00, ergonomics: 0.10 },
-      mobile:  { speed: 0.20, smartGraph: 0.15, nodeMem: 0.20, tickMem: 0.35, leak: 0.05, isolation: 0.00, ergonomics: 0.05 },
+      desktop: { speed: 0.20, frame: 0.20, smartGraph: 0.20, nodeMem: 0.05, tickMem: 0.20, leak: 0.05, isolation: 0.00, ergonomics: 0.10 },
+      mobile:  { speed: 0.15, frame: 0.20, smartGraph: 0.15, nodeMem: 0.15, tickMem: 0.25, leak: 0.05, isolation: 0.00, ergonomics: 0.05 },
     },
   },
 ]
@@ -429,6 +433,14 @@ class MatrixAdvisorService extends AbstractService {
     'advisor:memoryResource'
   )
 
+  // Параллельный ресурс №3
+  diamondResource = this.engine.resource(
+    (cfg, signal) =>
+      loadJsonSource(cfg.diamondLocalPath, cfg.diamondUrl, DEFAULT_DIAMOND_URL, signal),
+    this.config,
+    'advisor:diamondResource'
+  )
+
   // Вычисляемый узел нормализации и скоринга всех движков
   scoredEngines = this.engine.computed(() => {
     const colliderData = this.colliderResource.value.data
@@ -442,7 +454,7 @@ class MatrixAdvisorService extends AbstractService {
       if (!m) throw new Error(`Не найдена пара в memory-benchmark для движка: ${key}`)
       const hardCount = Number.parseInt(String(c['hard() calls']), 10) || 6
       const traits = ARCH_TRAITS[key] || { isolation: 50, ergonomics: 50, tag: 'Reactive Engine' }
-
+      
       return {
         engine: key,
         version: c.Version || m.Version || '',
@@ -461,6 +473,7 @@ class MatrixAdvisorService extends AbstractService {
     const maxOps = Math.max(...mergedEngines.map((e) => e.opsPerSec))
     const minNode = Math.min(...mergedEngines.map((e) => e.nodeBytes))
     const minTick = Math.min(...mergedEngines.map((e) => e.tickAllocBytes))
+    const minDiamond = Math.min(...mergedEngines.map((e) => e.diamondScoreUs))
 
     return mergedEngines.map((e) => ({
       ...e,
@@ -476,6 +489,7 @@ class MatrixAdvisorService extends AbstractService {
         leak: e.leakBytes <= 0 ? 100 : 100 / (1 + e.leakBytes / 25),
         isolation: e.isolation,
         ergonomics: e.ergonomics,
+        frame: (minDiamond / Math.max(e.diamondScoreUs, 1)) * 100,
       },
     }))
   }, 'advisor:scoredEngines')
@@ -484,6 +498,7 @@ class MatrixAdvisorService extends AbstractService {
   report = this.engine.computed(() => {
     const colliderData = this.colliderResource.value.data
     const memoryData = this.memoryResource.value.data
+    const diamondData = this.diamondResource.value.data
     const engines = this.scoredEngines.value
     if (!colliderData || !memoryData || engines.length === 0) return null
 
@@ -523,6 +538,7 @@ class MatrixAdvisorService extends AbstractService {
       sources: {
         colliderTimestamp: colliderData.timestamp,
         memoryTimestamp: memoryData.timestamp,
+        diamondTimestamp: diamondData.timestamp,
       },
       engines,
       scenarios,
@@ -593,16 +609,16 @@ class MatrixAdvisorService extends AbstractService {
       })
       .join('\n')
 
-    const weightsTableHeader = [
-      '| Сценарий | Профиль | `speed` | `smartGraph` | `nodeMem` | `tickMem` | `leak` | `isolation` | `ergonomics` |',
-      '| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |',
-    ].join('\n')
+      const weightsTableHeader = [
+        '| Сценарий | Профиль | `speed` | `frame` | `smartGraph` | `nodeMem` | `tickMem` | `leak` | `isolation` | `ergonomics` |',
+        '| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |',
+      ].join('\n')
 
-    const weightsTableRows = SCENARIOS.map((sc) => {
-      const d = sc.weights.desktop
-      const m = sc.weights.mobile
-      return `| **${sc.title}** | 💻 / 📱 | \`${d.speed.toFixed(2)}\` / \`${m.speed.toFixed(2)}\` | \`${d.smartGraph.toFixed(2)}\` / \`${m.smartGraph.toFixed(2)}\` | \`${d.nodeMem.toFixed(2)}\` / \`${m.nodeMem.toFixed(2)}\` | \`${d.tickMem.toFixed(2)}\` / \`${m.tickMem.toFixed(2)}\` | \`${d.leak.toFixed(2)}\` / \`${m.leak.toFixed(2)}\` | \`${d.isolation.toFixed(2)}\` / \`${m.isolation.toFixed(2)}\` | \`${d.ergonomics.toFixed(2)}\` / \`${m.ergonomics.toFixed(2)}\` |`
-    }).join('\n')
+      const weightsTableRows = SCENARIOS.map((sc) => {
+        const d = sc.weights.desktop
+        const m = sc.weights.mobile
+        return `| **${sc.title}** | 💻 / 📱 | \`${d.speed.toFixed(2)}\` / \`${m.speed.toFixed(2)}\` | \`${d.frame.toFixed(2)}\` / \`${m.frame.toFixed(2)}\` | \`${d.smartGraph.toFixed(2)}\` / \`${m.smartGraph.toFixed(2)}\` | \`${d.nodeMem.toFixed(2)}\` / \`${m.nodeMem.toFixed(2)}\` | \`${d.tickMem.toFixed(2)}\` / \`${m.tickMem.toFixed(2)}\` | \`${d.leak.toFixed(2)}\` / \`${m.leak.toFixed(2)}\` | \`${d.isolation.toFixed(2)}\` / \`${m.isolation.toFixed(2)}\` | \`${d.ergonomics.toFixed(2)}\` / \`${m.ergonomics.toFixed(2)}\` |`
+      }).join('\n')
 
     return `# reactive-matrix-advisor
 
@@ -611,6 +627,7 @@ class MatrixAdvisorService extends AbstractService {
 Практический матричный анализатор для выбора реактивного движка под реальные продуктовые сценарии (для **Desktop / Laptop** и **Mobile / Low-RAM**), объединяющий физические замеры двух изолированных стендов и чек-лист архитектурных возможностей API:
 1. **Вычислительный коллайдер:** [\`mol-collider-benchmark\`](https://github.com/pravosleva/mol-collider-benchmark) (\`${report.sources.colliderTimestamp}\`)
 2. **Коллайдер памяти и GC:** [\`reactive-memory-benchmark\`](https://github.com/pravosleva/reactive-memory-benchmark) (\`${report.sources.memoryTimestamp}\`)
+3. **Коллайдер одиночного кадра:** [\`reactive-diamond-benchmark\`](https://github.com/pravosleva/reactive-diamond-benchmark)  (\`${report.sources.diamondTimestamp}\`)
 
 ## 1. Матрица рекомендаций по сценариям (Топ-5)
 
@@ -635,7 +652,7 @@ ${capabilitiesTableRows}
 
 ## 4. Веса критериев по сценариям (\`Desktop\` / \`Mobile\`)
 
-В каждом профиле сумма всех 7 весов равна \`1.00\` (\`100%\`). В профиле **Mobile / Low-RAM** приоритет смещается в сторону минимального веса узла (\`nodeMem\`), низкого давления на сборщик мусора (\`tickMem\`) и отсутствия утечек (\`leak\`):
+В каждом профиле сумма всех 8 весов равна \`1.00\` (\`100%\`). В профиле **Mobile / Low-RAM** приоритет смещается в сторону минимального веса узла (\`nodeMem\`), низкого давления на сборщик мусора (\`tickMem\`) и отсутствия утечек (\`leak\`):
 
 ${weightsTableHeader}
 ${weightsTableRows}
@@ -658,16 +675,17 @@ const advisor = engine.inject(MatrixAdvisorService)
 
 try {
   await engine.when(
-    () => !advisor.colliderResource.value.loading && !advisor.memoryResource.value.loading,
+    () =>
+      !advisor.colliderResource.value.loading &&
+      !advisor.memoryResource.value.loading &&
+      !advisor.diamondResource.value.loading,
     { timeoutMs: 15000 }
   )
+  if (advisor.diamondResource.value.error) throw advisor.diamondResource.value.error
 
-  if (advisor.colliderResource.value.error) {
-    throw advisor.colliderResource.value.error
-  }
-  if (advisor.memoryResource.value.error) {
-    throw advisor.memoryResource.value.error
-  }
+  if (advisor.colliderResource.value.error) throw advisor.colliderResource.value.error
+  
+  if (advisor.memoryResource.value.error) throw advisor.memoryResource.value.error
 
   const resultsDir = new URL('./results/', import.meta.url)
   fs.mkdirSync(resultsDir, { recursive: true })
