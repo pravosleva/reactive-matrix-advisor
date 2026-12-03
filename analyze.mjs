@@ -18,6 +18,11 @@ if (fs.existsSync(envPath)) {
   }
 }
 
+const argPrimitives = process.argv.find((a) => a.startsWith('--primitives='))
+const INCLUDE_PRIMITIVES = argPrimitives
+  ? argPrimitives.split('=')[1] === 'true' || argPrimitives.split('=')[1] === '1'
+  : process.env.INCLUDE_PRIMITIVES === 'true' || process.env.INCLUDE_PRIMITIVES === '1'
+
 const DEFAULT_COLLIDER_URL =
   'https://raw.githubusercontent.com/pravosleva/mol-collider-benchmark/refs/heads/master/results/last-benchmark.json'
 const DEFAULT_MEMORY_URL =
@@ -198,6 +203,7 @@ const ENGINE_CAPABILITIES = {
       'Контекст наследования `this.$` (`$mol_ambient`), детерминированные деструкторы, встроенный `$mol_compare_deep`, автобатчинг и прозрачный `sync-over-async`. Нет отдельного API снимков для SSR и глубокого Proxy (используется мемоизация свойств).',
   },
   'alien-signals': {
+    isPrimitive: true,
     tag: 'Low-level Primitive',
     isolationFlags: {
       scopedContainer: 1,     // effectScope() в v3+
@@ -216,6 +222,7 @@ const ENGINE_CAPABILITIES = {
       'Минималистичный push-pull примитив: в v3+ есть `effectScope` для каскадной отписки и `startBatch`/`endBatch`, но полностью отсутствуют DI, компараторы, асинхронные ресурсы и Proxy.',
   },
   '@preact/signals-core': {
+    isPrimitive: true,
     tag: 'Minimalist Signal Primitive',
     isolationFlags: {
       scopedContainer: 0,     // нет effectScope / createRoot в core
@@ -252,6 +259,7 @@ const ENGINE_CAPABILITIES = {
       'Изоляция подграфов и каскадная очистка через `$effect.root()`, автоматический батчинг с `flushSync()` и глубокий реактивный `Proxy` в `$state()` из коробки. В автономном ядре рун без SvelteKit отсутствуют DI, кастомный `equals` и `resource()`.',
   },
   'lite-signal (@zakkster/lite-signal)': {
+    isPrimitive: true,
     tag: 'Fixed-Pool Zero-GC Primitive',
     isolationFlags: {
       scopedContainer: 1,     // createRegistry() — изолированный пул узлов и связей
@@ -292,6 +300,7 @@ const ARCH_TRAITS = Object.fromEntries(
         ergonomicsFlags: cfg.ergonomicsFlags,
         rationale: cfg.rationale,
         tag: cfg.tag,
+        isPrimitive: Boolean(cfg.isPrimitive)
       },
     ]
   })
@@ -413,6 +422,8 @@ class MatrixAdvisorService extends AbstractService {
       colliderUrl: process.env.COLLIDER_JSON_URL,
       memoryLocalPath: process.env.MEMORY_JSON_PATH,
       memoryUrl: process.env.MEMORY_JSON_URL,
+      diamondLocalPath: process.env.DIAMOND_JSON_PATH,
+      diamondUrl: process.env.DIAMOND_JSON_URL,
     },
     'advisor:config'
   )
@@ -445,19 +456,30 @@ class MatrixAdvisorService extends AbstractService {
   scoredEngines = this.engine.computed(() => {
     const colliderData = this.colliderResource.value.data
     const memoryData = this.memoryResource.value.data
-    if (!colliderData || !memoryData) return []
+    const diamondData = this.diamondResource.value.data
+    if (!colliderData || !memoryData || !diamondData) return []
 
     const memoryMap = new Map(memoryData.results.map((r) => [normalizeName(r.Engine), r]))
+    const diamondMap = new Map(diamondData.results.map((r) => [normalizeName(r.Engine), r]))
+
     const mergedEngines = colliderData.results.map((c) => {
       const key = normalizeName(c.Engine)
       const m = memoryMap.get(key)
+      const d = diamondMap.get(key)
       if (!m) throw new Error(`Не найдена пара в memory-benchmark для движка: ${key}`)
+      if (!d) throw new Error(`Не найдена пара в diamond-benchmark для движка: ${key}`)
       const hardCount = Number.parseInt(String(c['hard() calls']), 10) || 6
-      const traits = ARCH_TRAITS[key] || { isolation: 50, ergonomics: 50, tag: 'Reactive Engine' }
-      
+      const traits = ARCH_TRAITS[key] || {
+        isPrimitive: false,
+        isolation: 50,
+        ergonomics: 50,
+        tag: 'Reactive Engine',
+      }
+
       return {
         engine: key,
-        version: c.Version || m.Version || '',
+        version: c.Version || m.Version || d.Version || '',
+        isPrimitive: traits.isPrimitive,
         tag: traits.tag,
         opsPerSec: Number(c['ops/sec']),
         bestTimeMs: Number(c['Best Time (ms)']),
@@ -465,6 +487,8 @@ class MatrixAdvisorService extends AbstractService {
         nodeBytes: Number(m['Node (B)']),
         tickAllocBytes: Number(m['Tick Alloc (B)']),
         leakBytes: Number(m['Leak (B/cycle)']),
+        diamondScoreUs: Number(d['Diamond Score (µs)']),
+        frameP50Us: Number(d['Frame p50 (µs)']),
         isolation: traits.isolation,
         ergonomics: traits.ergonomics,
       }
@@ -500,10 +524,13 @@ class MatrixAdvisorService extends AbstractService {
     const memoryData = this.memoryResource.value.data
     const diamondData = this.diamondResource.value.data
     const engines = this.scoredEngines.value
-    if (!colliderData || !memoryData || engines.length === 0) return null
+    if (!colliderData || !memoryData || !diamondData || engines.length === 0) return null
+
+    const rankedPool = INCLUDE_PRIMITIVES ? engines : engines.filter((e) => !e.isPrimitive)
+    const excludedPrimitives = engines.filter((e) => e.isPrimitive).map((e) => e.engine)
 
     const evaluateProfile = (profileWeights) =>
-      engines
+      rankedPool
         .map((e) => {
           let total = 0
           for (const [k, w] of Object.entries(profileWeights)) {
@@ -519,6 +546,7 @@ class MatrixAdvisorService extends AbstractService {
             nodeBytes: e.nodeBytes,
             tickAllocBytes: e.tickAllocBytes,
             leakBytes: e.leakBytes,
+            diamondScoreUs: e.diamondScoreUs,
             norm: e.norm,
           }
         })
@@ -535,6 +563,8 @@ class MatrixAdvisorService extends AbstractService {
 
     return {
       generatedAt: new Date().toISOString(),
+      includePrimitives: INCLUDE_PRIMITIVES,
+      excludedPrimitives,
       sources: {
         colliderTimestamp: colliderData.timestamp,
         memoryTimestamp: memoryData.timestamp,
@@ -609,16 +639,21 @@ class MatrixAdvisorService extends AbstractService {
       })
       .join('\n')
 
-      const weightsTableHeader = [
-        '| Сценарий | Профиль | `speed` | `frame` | `smartGraph` | `nodeMem` | `tickMem` | `leak` | `isolation` | `ergonomics` |',
-        '| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |',
-      ].join('\n')
+    const weightsTableHeader = [
+      '| Сценарий | Профиль | `speed` | `frame` | `smartGraph` | `nodeMem` | `tickMem` | `leak` | `isolation` | `ergonomics` |',
+      '| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |',
+    ].join('\n')
 
-      const weightsTableRows = SCENARIOS.map((sc) => {
-        const d = sc.weights.desktop
-        const m = sc.weights.mobile
-        return `| **${sc.title}** | 💻 / 📱 | \`${d.speed.toFixed(2)}\` / \`${m.speed.toFixed(2)}\` | \`${d.frame.toFixed(2)}\` / \`${m.frame.toFixed(2)}\` | \`${d.smartGraph.toFixed(2)}\` / \`${m.smartGraph.toFixed(2)}\` | \`${d.nodeMem.toFixed(2)}\` / \`${m.nodeMem.toFixed(2)}\` | \`${d.tickMem.toFixed(2)}\` / \`${m.tickMem.toFixed(2)}\` | \`${d.leak.toFixed(2)}\` / \`${m.leak.toFixed(2)}\` | \`${d.isolation.toFixed(2)}\` / \`${m.isolation.toFixed(2)}\` | \`${d.ergonomics.toFixed(2)}\` / \`${m.ergonomics.toFixed(2)}\` |`
-      }).join('\n')
+    const weightsTableRows = SCENARIOS.map((sc) => {
+      const d = sc.weights.desktop
+      const m = sc.weights.mobile
+      return `| **${sc.title}** | 💻 / 📱 | \`${d.speed.toFixed(2)}\` / \`${m.speed.toFixed(2)}\` | \`${d.frame.toFixed(2)}\` / \`${m.frame.toFixed(2)}\` | \`${d.smartGraph.toFixed(2)}\` / \`${m.smartGraph.toFixed(2)}\` | \`${d.nodeMem.toFixed(2)}\` / \`${m.nodeMem.toFixed(2)}\` | \`${d.tickMem.toFixed(2)}\` / \`${m.tickMem.toFixed(2)}\` | \`${d.leak.toFixed(2)}\` / \`${m.leak.toFixed(2)}\` | \`${d.isolation.toFixed(2)}\` / \`${m.isolation.toFixed(2)}\` | \`${d.ergonomics.toFixed(2)}\` / \`${m.ergonomics.toFixed(2)}\` |`
+    }).join('\n')
+
+    const scopeNote = report.includePrimitives
+      ? `> **Режим рейтинга:** в топы включены все участники, включая низкоуровневые сигнальные примитивы (\`${report.excludedPrimitives.join('`, `')}\`). Чтобы оставить только полноценные реактивные движки, запустите \`npm run build\`.`
+      : `> **Примечание по составу топов:** в сценарные таблицы и итоговые диаграммы включены только **полноценные реактивные движки** (с поддержкой DI, скоупов/жизненного цикла, батчинга или глубокой реактивности). Низкоуровневые сигнальные примитивы (\`${report.excludedPrimitives.join('`, `')}\`) исключены из топов, так как представляют собой базовые строительные блоки без прикладного стека (при необходимости их можно включить флагом \`INCLUDE_PRIMITIVES=true npm run build\`).`
+
 
     return `# reactive-matrix-advisor
 
@@ -628,6 +663,8 @@ class MatrixAdvisorService extends AbstractService {
 1. **Вычислительный коллайдер:** [\`mol-collider-benchmark\`](https://github.com/pravosleva/mol-collider-benchmark) (\`${report.sources.colliderTimestamp}\`)
 2. **Коллайдер памяти и GC:** [\`reactive-memory-benchmark\`](https://github.com/pravosleva/reactive-memory-benchmark) (\`${report.sources.memoryTimestamp}\`)
 3. **Коллайдер одиночного кадра:** [\`reactive-diamond-benchmark\`](https://github.com/pravosleva/reactive-diamond-benchmark)  (\`${report.sources.diamondTimestamp}\`)
+
+${scopeNote}
 
 ## 1. Матрица рекомендаций по сценариям (Топ-5)
 

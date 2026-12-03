@@ -277,9 +277,13 @@ const svgOutputComputed = engine.computed(() => {
     })
     .join('\n')
 
-  const subtitle = `Sources: mol-collider (${data.sources.colliderTimestamp.slice(0, 10)}) + reactive-memory (${data.sources.memoryTimestamp.slice(0, 10)})`
-  const footerLine1 = `Generated: ${data.generatedAt}`
-  const footerLine2 = `Score: 0..100 weighted index (Speed, SmartGraph, NodeMem, TickMem, Leak, Isolation, DX)`
+  //const subtitle = `Sources: mol-collider (${data.sources.colliderTimestamp.slice(0, 10)}) + reactive-memory (${data.sources.memoryTimestamp.slice(0, 10)})`
+  // const footerLine1 = `Generated: ${data.generatedAt}`
+  const modeTag = data.includePrimitives ? 'All engines + primitives' : 'Full engines only (primitives excluded)'
+  const subtitle = `Sources: benchmarks: #1 (${data.sources.colliderTimestamp.slice(0, 10)}) + #2 (${data.sources.memoryTimestamp.slice(0, 10)}) + #4 (${data.sources.diamondTimestamp.slice(0, 10)})`
+  const footerLine2 = `Score: 0..100 weighted index (${CRITERIA_META.map((c) => c.short).join(', ')})`
+
+  // const footerLine2 = `Score: 0..100 weighted index (Speed, SmartGraph, NodeMem, TickMem, Leak, Isolation, DX)`
 
   return [
     `<?xml version="1.0" encoding="UTF-8"?>`,
@@ -291,7 +295,7 @@ const svgOutputComputed = engine.computed(() => {
     renderCriteriaLegend(cfg.padX, 99),
     `  <line x1="${cfg.padX}" y1="116" x2="${cfg.width - cfg.padX}" y2="116" stroke="#21262d" stroke-width="1" />`,
     cardsSvg,
-    `  <text x="${cfg.padX}" y="${totalHeight - 34}" fill="#6e7681" font-family="'DejaVu Sans Mono', monospace" font-size="10.5">${escapeXml(footerLine1)}</text>`,
+    `  <text x="${cfg.padX}" y="${totalHeight - 34}" fill="#6e7681" font-family="'DejaVu Sans Mono', monospace" font-size="10.5">Generated: ${data.generatedAt} | ${modeTag}</text>`,
     `  <text x="${cfg.padX}" y="${totalHeight - 16}" fill="#6e7681" font-family="'DejaVu Sans Mono', monospace" font-size="10.5">${escapeXml(footerLine2)}</text>`,
     `</svg>`,
   ].join('\n')

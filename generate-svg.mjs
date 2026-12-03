@@ -253,8 +253,11 @@ const svgOutputComputed = engine.computed(() => {
     })
     .join('\n')
 
-  const subtitle = `Sources: mol-collider (${data.sources.colliderTimestamp.slice(0, 10)}) + reactive-memory (${data.sources.memoryTimestamp.slice(0, 10)})`
-  const footer = `Generated: ${data.generatedAt} | Score: 0..100 weighted index (Speed, SmartGraph, NodeMem, TickMem, Leak, Isolation, DX)`
+  // const subtitle = `Sources: mol-collider (${data.sources.colliderTimestamp.slice(0, 10)}) + reactive-memory (${data.sources.memoryTimestamp.slice(0, 10)})`
+  // const footer = `Generated: ${data.generatedAt} | Score: 0..100 weighted index (Speed, SmartGraph, NodeMem, TickMem, Leak, Isolation, DX)`
+  const modeTag = data.includePrimitives ? 'All engines + primitives' : 'Full engines only (primitives excluded)'
+  const subtitle = `Sources: collider (${data.sources.colliderTimestamp.slice(0, 10)}) + memory (${data.sources.memoryTimestamp.slice(0, 10)}) + diamond (${data.sources.diamondTimestamp.slice(0, 10)}) | ${modeTag}`
+  const footer = `Generated: ${data.generatedAt} | Score: 0..100 weighted index (Speed, Frame, SmartGraph, NodeMem, TickMem, Leak, Isolation, DX)`
 
   return [
     `<?xml version="1.0" encoding="UTF-8"?>`,

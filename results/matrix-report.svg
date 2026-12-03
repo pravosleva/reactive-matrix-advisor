@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="2164" viewBox="0 0 1120 2164">
   <rect width="100%" height="100%" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
 <text x="32" y="40" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="20" font-weight="700">Reactive Matrix Advisor — Scenario Selection (Desktop vs Mobile)</text>
-<text x="32" y="64" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12">Sources: mol-collider (2026-12-02) + reactive-memory (2026-12-02)</text>
+<text x="32" y="64" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12">Sources: collider (2026-12-02) + memory (2026-12-02) + diamond (2026-12-02) | Full engines only (primitives excluded)</text>
   <rect x="32" y="81" width="11" height="11" rx="2" fill="#38bdf8" />
   <text x="48" y="90" fill="#c9d1d9" font-family="'DejaVu Sans Mono', monospace" font-size="11">Speed</text>
   <rect x="100" y="81" width="11" height="11" rx="2" fill="#a855f7" />
@@ -52,48 +52,51 @@
     <rect x="453.99999999999994" y="72" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="463.99999999999994" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="38" y="102" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">lite-signal v1.6.0</text>
-    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+2.6</text>
+    <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core v22.3.0</text>
+    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.1</text>
     <rect x="356" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-gis-maps-0"><rect x="356" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-gis-maps-0)">
-    <rect x="356.0" y="93" width="16.4" height="9" fill="#38bdf8" />
-    <rect x="372.4" y="93" width="17.6" height="9" fill="#818cf8" />
-    <rect x="390.0" y="93" width="1.9" height="9" fill="#f43f5e" />
-    <rect x="391.9" y="93" width="13.2" height="9" fill="#fb923c" />
-    <rect x="405.1" y="93" width="11.3" height="9" fill="#facc15" />
-    <rect x="416.5" y="93" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="419.8" y="93" width="1.8" height="9" fill="#4ade80" />
+    <rect x="356.0" y="93" width="16.2" height="9" fill="#38bdf8" />
+    <rect x="372.2" y="93" width="12.6" height="9" fill="#a855f7" />
+    <rect x="384.8" y="93" width="17.6" height="9" fill="#818cf8" />
+    <rect x="402.4" y="93" width="2.1" height="9" fill="#f43f5e" />
+    <rect x="404.5" y="93" width="10.5" height="9" fill="#fb923c" />
+    <rect x="415.1" y="93" width="6.3" height="9" fill="#facc15" />
+    <rect x="421.4" y="93" width="4.4" height="9" fill="#2dd4bf" />
+    <rect x="425.8" y="93" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">74.5</text>
+    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">83.3</text>
     <text x="38" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
     <rect x="356" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-gis-maps-1"><rect x="356" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-gis-maps-1)">
     <rect x="356.0" y="119" width="17.6" height="9" fill="#38bdf8" />
-    <rect x="373.6" y="119" width="17.6" height="9" fill="#818cf8" />
-    <rect x="391.2" y="119" width="1.7" height="9" fill="#f43f5e" />
-    <rect x="392.9" y="119" width="13.2" height="9" fill="#fb923c" />
-    <rect x="406.1" y="119" width="5.4" height="9" fill="#facc15" />
-    <rect x="411.6" y="119" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="414.9" y="119" width="4.4" height="9" fill="#4ade80" />
+    <rect x="373.6" y="119" width="9.9" height="9" fill="#a855f7" />
+    <rect x="383.5" y="119" width="17.6" height="9" fill="#818cf8" />
+    <rect x="401.1" y="119" width="1.7" height="9" fill="#f43f5e" />
+    <rect x="402.8" y="119" width="13.2" height="9" fill="#fb923c" />
+    <rect x="416.0" y="119" width="5.4" height="9" fill="#facc15" />
+    <rect x="421.5" y="119" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="424.8" y="119" width="4.4" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">71.9</text>
+    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">83.2</text>
     <text x="38" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="356" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-gis-maps-2"><rect x="356" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-gis-maps-2)">
-    <rect x="356.0" y="145" width="16.2" height="9" fill="#38bdf8" />
-    <rect x="372.2" y="145" width="17.6" height="9" fill="#818cf8" />
-    <rect x="389.8" y="145" width="2.1" height="9" fill="#f43f5e" />
-    <rect x="392.0" y="145" width="10.5" height="9" fill="#fb923c" />
-    <rect x="402.5" y="145" width="6.3" height="9" fill="#facc15" />
-    <rect x="408.8" y="145" width="4.4" height="9" fill="#2dd4bf" />
-    <rect x="413.2" y="145" width="3.5" height="9" fill="#4ade80" />
+    <rect x="356.0" y="145" width="15.4" height="9" fill="#38bdf8" />
+    <rect x="371.4" y="145" width="10.7" height="9" fill="#a855f7" />
+    <rect x="382.1" y="145" width="17.6" height="9" fill="#818cf8" />
+    <rect x="399.7" y="145" width="3.4" height="9" fill="#f43f5e" />
+    <rect x="403.1" y="145" width="6.9" height="9" fill="#fb923c" />
+    <rect x="409.9" y="145" width="6.5" height="9" fill="#facc15" />
+    <rect x="416.4" y="145" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="419.7" y="145" width="1.8" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">69.0</text>
+    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">74.4</text>
     <line x1="560" y1="44" x2="560" y2="170" stroke="#21262d" stroke-width="1" />
     <rect x="585" y="43" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="589.5" cy="53.8" r="0.8" fill="#10b981" />
@@ -122,45 +125,48 @@
     <rect x="1003.8" y="72" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="1013.8" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="582" y="102" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">lite-signal v1.6.0</text>
-    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+4.1</text>
+    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core v22.3.0</text>
+    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.2</text>
     <rect x="900" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-gis-maps-0"><rect x="900" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-gis-maps-0)">
-    <rect x="900.0" y="93" width="8.2" height="9" fill="#38bdf8" />
-    <rect x="908.2" y="93" width="13.2" height="9" fill="#818cf8" />
-    <rect x="921.4" y="93" width="7.7" height="9" fill="#f43f5e" />
-    <rect x="929.1" y="93" width="17.6" height="9" fill="#fb923c" />
-    <rect x="946.7" y="93" width="11.3" height="9" fill="#facc15" />
-    <rect x="958.1" y="93" width="1.8" height="9" fill="#4ade80" />
+    <rect x="900.0" y="93" width="8.1" height="9" fill="#38bdf8" />
+    <rect x="908.1" y="93" width="12.6" height="9" fill="#a855f7" />
+    <rect x="920.7" y="93" width="13.2" height="9" fill="#818cf8" />
+    <rect x="933.9" y="93" width="8.6" height="9" fill="#f43f5e" />
+    <rect x="942.5" y="93" width="14.1" height="9" fill="#fb923c" />
+    <rect x="956.5" y="93" width="6.3" height="9" fill="#facc15" />
+    <rect x="962.8" y="93" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">68.0</text>
+    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.4</text>
     <text x="582" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
     <rect x="900" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-gis-maps-1"><rect x="900" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-gis-maps-1)">
     <rect x="900.0" y="119" width="8.8" height="9" fill="#38bdf8" />
-    <rect x="908.8" y="119" width="13.2" height="9" fill="#818cf8" />
-    <rect x="922.0" y="119" width="6.8" height="9" fill="#f43f5e" />
-    <rect x="928.8" y="119" width="17.6" height="9" fill="#fb923c" />
-    <rect x="946.4" y="119" width="5.4" height="9" fill="#facc15" />
-    <rect x="951.9" y="119" width="4.4" height="9" fill="#4ade80" />
+    <rect x="908.8" y="119" width="9.9" height="9" fill="#a855f7" />
+    <rect x="918.7" y="119" width="13.2" height="9" fill="#818cf8" />
+    <rect x="931.9" y="119" width="6.8" height="9" fill="#f43f5e" />
+    <rect x="938.8" y="119" width="17.6" height="9" fill="#fb923c" />
+    <rect x="956.4" y="119" width="5.4" height="9" fill="#facc15" />
+    <rect x="961.8" y="119" width="4.4" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">63.9</text>
+    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.2</text>
     <text x="582" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="900" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-gis-maps-2"><rect x="900" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-gis-maps-2)">
-    <rect x="900.0" y="145" width="8.1" height="9" fill="#38bdf8" />
-    <rect x="908.1" y="145" width="13.2" height="9" fill="#818cf8" />
-    <rect x="921.3" y="145" width="8.6" height="9" fill="#f43f5e" />
-    <rect x="929.9" y="145" width="14.1" height="9" fill="#fb923c" />
-    <rect x="943.9" y="145" width="6.3" height="9" fill="#facc15" />
-    <rect x="950.3" y="145" width="3.5" height="9" fill="#4ade80" />
+    <rect x="900.0" y="145" width="7.7" height="9" fill="#38bdf8" />
+    <rect x="907.7" y="145" width="10.7" height="9" fill="#a855f7" />
+    <rect x="918.4" y="145" width="13.2" height="9" fill="#818cf8" />
+    <rect x="931.6" y="145" width="13.6" height="9" fill="#f43f5e" />
+    <rect x="945.2" y="145" width="9.2" height="9" fill="#fb923c" />
+    <rect x="954.3" y="145" width="6.5" height="9" fill="#facc15" />
+    <rect x="960.8" y="145" width="1.8" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">61.1</text>
+    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">71.1</text>
   </g>
   <g transform="translate(0, 326)">
     <rect x="20" y="0" width="1080" height="184" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -195,47 +201,50 @@
     <text x="464" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 20%</text>
     <text x="38" y="102" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
     <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@pravosleva/reactive-engine v3.0.7-beta.3</text>
-    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+2.6</text>
+    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.5</text>
     <rect x="356" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-multi-step-forms-0"><rect x="356" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-multi-step-forms-0)">
     <rect x="356.0" y="93" width="13.2" height="9" fill="#38bdf8" />
-    <rect x="369.2" y="93" width="22.0" height="9" fill="#818cf8" />
-    <rect x="391.2" y="93" width="1.7" height="9" fill="#f43f5e" />
-    <rect x="392.9" y="93" width="4.4" height="9" fill="#fb923c" />
-    <rect x="397.3" y="93" width="3.6" height="9" fill="#facc15" />
-    <rect x="400.9" y="93" width="6.6" height="9" fill="#2dd4bf" />
-    <rect x="407.5" y="93" width="17.6" height="9" fill="#4ade80" />
+    <rect x="369.2" y="93" width="6.6" height="9" fill="#a855f7" />
+    <rect x="375.8" y="93" width="22.0" height="9" fill="#818cf8" />
+    <rect x="397.8" y="93" width="1.7" height="9" fill="#f43f5e" />
+    <rect x="399.5" y="93" width="4.4" height="9" fill="#fb923c" />
+    <rect x="403.9" y="93" width="3.6" height="9" fill="#facc15" />
+    <rect x="407.6" y="93" width="6.6" height="9" fill="#2dd4bf" />
+    <rect x="414.2" y="93" width="17.6" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">78.6</text>
+    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">86.1</text>
     <text x="38" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
     <rect x="356" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-multi-step-forms-1"><rect x="356" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-multi-step-forms-1)">
     <rect x="356.0" y="119" width="12.2" height="9" fill="#38bdf8" />
-    <rect x="368.2" y="119" width="22.0" height="9" fill="#818cf8" />
-    <rect x="390.2" y="119" width="2.1" height="9" fill="#f43f5e" />
-    <rect x="392.3" y="119" width="3.5" height="9" fill="#fb923c" />
-    <rect x="395.8" y="119" width="4.2" height="9" fill="#facc15" />
-    <rect x="400.0" y="119" width="8.8" height="9" fill="#2dd4bf" />
-    <rect x="408.8" y="119" width="14.1" height="9" fill="#4ade80" />
+    <rect x="368.2" y="119" width="8.4" height="9" fill="#a855f7" />
+    <rect x="376.6" y="119" width="22.0" height="9" fill="#818cf8" />
+    <rect x="398.6" y="119" width="2.1" height="9" fill="#f43f5e" />
+    <rect x="400.7" y="119" width="3.5" height="9" fill="#fb923c" />
+    <rect x="404.2" y="119" width="4.2" height="9" fill="#facc15" />
+    <rect x="408.4" y="119" width="8.8" height="9" fill="#2dd4bf" />
+    <rect x="417.2" y="119" width="14.1" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">76.0</text>
+    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">85.6</text>
     <text x="38" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol_wire v1.0.1859</text>
     <rect x="356" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-multi-step-forms-2"><rect x="356" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-multi-step-forms-2)">
     <rect x="356.0" y="145" width="9.8" height="9" fill="#38bdf8" />
-    <rect x="365.8" y="145" width="22.0" height="9" fill="#818cf8" />
-    <rect x="387.8" y="145" width="3.0" height="9" fill="#f43f5e" />
-    <rect x="390.7" y="145" width="0.7" height="9" fill="#fb923c" />
-    <rect x="391.5" y="145" width="8.8" height="9" fill="#facc15" />
-    <rect x="400.3" y="145" width="6.6" height="9" fill="#2dd4bf" />
-    <rect x="406.9" y="145" width="14.1" height="9" fill="#4ade80" />
+    <rect x="365.8" y="145" width="0.6" height="9" fill="#a855f7" />
+    <rect x="366.3" y="145" width="22.0" height="9" fill="#818cf8" />
+    <rect x="388.3" y="145" width="3.0" height="9" fill="#f43f5e" />
+    <rect x="391.3" y="145" width="0.7" height="9" fill="#fb923c" />
+    <rect x="392.0" y="145" width="8.8" height="9" fill="#facc15" />
+    <rect x="400.8" y="145" width="6.6" height="9" fill="#2dd4bf" />
+    <rect x="407.4" y="145" width="14.1" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">73.8</text>
+    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">74.5</text>
     <line x1="560" y1="44" x2="560" y2="170" stroke="#21262d" stroke-width="1" />
     <rect x="585" y="43" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="589.5" cy="53.8" r="0.8" fill="#10b981" />
@@ -265,48 +274,51 @@
     <rect x="1003.8" y="72" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="1013.8" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 10%</text>
     <text x="582" y="102" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol_wire v1.0.1859</text>
-    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.7</text>
+    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core v22.3.0</text>
+    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+1.4</text>
     <rect x="900" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-multi-step-forms-0"><rect x="900" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-multi-step-forms-0)">
-    <rect x="900.0" y="93" width="6.5" height="9" fill="#38bdf8" />
-    <rect x="906.5" y="93" width="17.6" height="9" fill="#818cf8" />
-    <rect x="924.1" y="93" width="12.0" height="9" fill="#f43f5e" />
-    <rect x="936.1" y="93" width="1.4" height="9" fill="#fb923c" />
-    <rect x="937.5" y="93" width="13.2" height="9" fill="#facc15" />
-    <rect x="950.7" y="93" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="954.0" y="93" width="7.0" height="9" fill="#4ade80" />
+    <rect x="900.0" y="93" width="8.1" height="9" fill="#38bdf8" />
+    <rect x="908.1" y="93" width="8.4" height="9" fill="#a855f7" />
+    <rect x="916.5" y="93" width="17.6" height="9" fill="#818cf8" />
+    <rect x="934.1" y="93" width="8.6" height="9" fill="#f43f5e" />
+    <rect x="942.7" y="93" width="7.0" height="9" fill="#fb923c" />
+    <rect x="949.7" y="93" width="6.3" height="9" fill="#facc15" />
+    <rect x="956.0" y="93" width="4.4" height="9" fill="#2dd4bf" />
+    <rect x="960.4" y="93" width="7.0" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">69.4</text>
+    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">76.6</text>
     <text x="582" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">lite-signal v1.6.0</text>
+    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
     <rect x="900" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-multi-step-forms-1"><rect x="900" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-multi-step-forms-1)">
-    <rect x="900.0" y="119" width="8.2" height="9" fill="#38bdf8" />
-    <rect x="908.2" y="119" width="17.6" height="9" fill="#818cf8" />
-    <rect x="925.8" y="119" width="7.7" height="9" fill="#f43f5e" />
-    <rect x="933.5" y="119" width="8.8" height="9" fill="#fb923c" />
-    <rect x="942.3" y="119" width="11.3" height="9" fill="#facc15" />
-    <rect x="953.7" y="119" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="957.0" y="119" width="3.5" height="9" fill="#4ade80" />
+    <rect x="900.0" y="119" width="8.8" height="9" fill="#38bdf8" />
+    <rect x="908.8" y="119" width="6.6" height="9" fill="#a855f7" />
+    <rect x="915.4" y="119" width="17.6" height="9" fill="#818cf8" />
+    <rect x="933.0" y="119" width="6.8" height="9" fill="#f43f5e" />
+    <rect x="939.8" y="119" width="8.8" height="9" fill="#fb923c" />
+    <rect x="948.6" y="119" width="5.4" height="9" fill="#facc15" />
+    <rect x="954.1" y="119" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="957.4" y="119" width="8.8" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">68.7</text>
+    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.2</text>
     <text x="582" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
+    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="900" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-multi-step-forms-2"><rect x="900" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-multi-step-forms-2)">
-    <rect x="900.0" y="145" width="8.8" height="9" fill="#38bdf8" />
-    <rect x="908.8" y="145" width="17.6" height="9" fill="#818cf8" />
-    <rect x="926.4" y="145" width="6.8" height="9" fill="#f43f5e" />
-    <rect x="933.2" y="145" width="8.8" height="9" fill="#fb923c" />
-    <rect x="942.0" y="145" width="5.4" height="9" fill="#facc15" />
-    <rect x="947.5" y="145" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="950.8" y="145" width="8.8" height="9" fill="#4ade80" />
+    <rect x="900.0" y="145" width="7.7" height="9" fill="#38bdf8" />
+    <rect x="907.7" y="145" width="7.1" height="9" fill="#a855f7" />
+    <rect x="914.8" y="145" width="17.6" height="9" fill="#818cf8" />
+    <rect x="932.4" y="145" width="13.6" height="9" fill="#f43f5e" />
+    <rect x="946.0" y="145" width="4.6" height="9" fill="#fb923c" />
+    <rect x="950.6" y="145" width="6.5" height="9" fill="#facc15" />
+    <rect x="957.0" y="145" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="960.3" y="145" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">67.7</text>
+    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">72.6</text>
   </g>
   <g transform="translate(0, 524)">
     <rect x="20" y="0" width="1080" height="184" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -341,33 +353,35 @@
     <text x="458.20000000000005" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 15%</text>
     <text x="38" y="102" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
     <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core v22.3.0</text>
-    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+2.5</text>
+    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+3.6</text>
     <rect x="356" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-mfe-cabinet-0"><rect x="356" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-mfe-cabinet-0)">
     <rect x="356.0" y="93" width="12.2" height="9" fill="#38bdf8" />
-    <rect x="368.2" y="93" width="13.2" height="9" fill="#818cf8" />
-    <rect x="381.4" y="93" width="2.1" height="9" fill="#f43f5e" />
-    <rect x="383.5" y="93" width="3.5" height="9" fill="#fb923c" />
-    <rect x="387.0" y="93" width="6.3" height="9" fill="#facc15" />
-    <rect x="393.3" y="93" width="22.0" height="9" fill="#2dd4bf" />
-    <rect x="415.3" y="93" width="10.6" height="9" fill="#4ade80" />
+    <rect x="368.2" y="93" width="4.2" height="9" fill="#a855f7" />
+    <rect x="372.4" y="93" width="13.2" height="9" fill="#818cf8" />
+    <rect x="385.6" y="93" width="2.1" height="9" fill="#f43f5e" />
+    <rect x="387.7" y="93" width="3.5" height="9" fill="#fb923c" />
+    <rect x="391.2" y="93" width="6.3" height="9" fill="#facc15" />
+    <rect x="397.5" y="93" width="22.0" height="9" fill="#2dd4bf" />
+    <rect x="419.5" y="93" width="10.6" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">79.4</text>
+    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">84.2</text>
     <text x="38" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
     <rect x="356" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-mfe-cabinet-1"><rect x="356" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-mfe-cabinet-1)">
     <rect x="356.0" y="119" width="13.2" height="9" fill="#38bdf8" />
-    <rect x="369.2" y="119" width="13.2" height="9" fill="#818cf8" />
-    <rect x="382.4" y="119" width="1.7" height="9" fill="#f43f5e" />
-    <rect x="384.1" y="119" width="4.4" height="9" fill="#fb923c" />
-    <rect x="388.5" y="119" width="5.4" height="9" fill="#facc15" />
-    <rect x="394.0" y="119" width="16.5" height="9" fill="#2dd4bf" />
-    <rect x="410.5" y="119" width="13.2" height="9" fill="#4ade80" />
+    <rect x="369.2" y="119" width="3.3" height="9" fill="#a855f7" />
+    <rect x="372.5" y="119" width="13.2" height="9" fill="#818cf8" />
+    <rect x="385.7" y="119" width="1.7" height="9" fill="#f43f5e" />
+    <rect x="387.4" y="119" width="4.4" height="9" fill="#fb923c" />
+    <rect x="391.8" y="119" width="5.4" height="9" fill="#facc15" />
+    <rect x="397.3" y="119" width="16.5" height="9" fill="#2dd4bf" />
+    <rect x="413.8" y="119" width="13.2" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">76.9</text>
+    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">80.6</text>
     <text x="38" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
     <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol_wire v1.0.1859</text>
     <rect x="356" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
@@ -381,7 +395,7 @@
     <rect x="395.9" y="145" width="16.5" height="9" fill="#2dd4bf" />
     <rect x="412.4" y="145" width="10.6" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">76.1</text>
+    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">76.4</text>
     <line x1="560" y1="44" x2="560" y2="170" stroke="#21262d" stroke-width="1" />
     <rect x="585" y="43" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="589.5" cy="53.8" r="0.8" fill="#10b981" />
@@ -411,48 +425,50 @@
     <rect x="1003.8" y="72" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="1013.8" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="582" y="102" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol_wire v1.0.1859</text>
-    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.6</text>
+    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core v22.3.0</text>
+    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+1.1</text>
     <rect x="900" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-mfe-cabinet-0"><rect x="900" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-mfe-cabinet-0)">
-    <rect x="900.0" y="93" width="6.5" height="9" fill="#38bdf8" />
-    <rect x="906.5" y="93" width="8.8" height="9" fill="#818cf8" />
-    <rect x="915.3" y="93" width="15.0" height="9" fill="#f43f5e" />
-    <rect x="930.3" y="93" width="1.4" height="9" fill="#fb923c" />
-    <rect x="931.7" y="93" width="17.6" height="9" fill="#facc15" />
-    <rect x="949.3" y="93" width="9.9" height="9" fill="#2dd4bf" />
-    <rect x="959.2" y="93" width="3.5" height="9" fill="#4ade80" />
+    <rect x="900.0" y="93" width="8.1" height="9" fill="#38bdf8" />
+    <rect x="908.1" y="93" width="4.2" height="9" fill="#a855f7" />
+    <rect x="912.3" y="93" width="8.8" height="9" fill="#818cf8" />
+    <rect x="921.1" y="93" width="10.7" height="9" fill="#f43f5e" />
+    <rect x="931.8" y="93" width="7.0" height="9" fill="#fb923c" />
+    <rect x="938.8" y="93" width="8.4" height="9" fill="#facc15" />
+    <rect x="947.3" y="93" width="13.2" height="9" fill="#2dd4bf" />
+    <rect x="960.5" y="93" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">71.3</text>
+    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">72.7</text>
     <text x="582" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">lite-signal v1.6.0</text>
+    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol_wire v1.0.1859</text>
     <rect x="900" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-mfe-cabinet-1"><rect x="900" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-mfe-cabinet-1)">
-    <rect x="900.0" y="119" width="8.2" height="9" fill="#38bdf8" />
-    <rect x="908.2" y="119" width="8.8" height="9" fill="#818cf8" />
-    <rect x="917.0" y="119" width="9.6" height="9" fill="#f43f5e" />
-    <rect x="926.6" y="119" width="8.8" height="9" fill="#fb923c" />
-    <rect x="935.4" y="119" width="15.1" height="9" fill="#facc15" />
-    <rect x="950.6" y="119" width="9.9" height="9" fill="#2dd4bf" />
-    <rect x="960.5" y="119" width="1.8" height="9" fill="#4ade80" />
+    <rect x="900.0" y="119" width="6.5" height="9" fill="#38bdf8" />
+    <rect x="906.5" y="119" width="8.8" height="9" fill="#818cf8" />
+    <rect x="915.3" y="119" width="15.0" height="9" fill="#f43f5e" />
+    <rect x="930.3" y="119" width="1.4" height="9" fill="#fb923c" />
+    <rect x="931.7" y="119" width="17.6" height="9" fill="#facc15" />
+    <rect x="949.3" y="119" width="9.9" height="9" fill="#2dd4bf" />
+    <rect x="959.2" y="119" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.7</text>
+    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">71.6</text>
     <text x="582" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="900" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-mfe-cabinet-2"><rect x="900" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-mfe-cabinet-2)">
-    <rect x="900.0" y="145" width="8.1" height="9" fill="#38bdf8" />
-    <rect x="908.1" y="145" width="8.8" height="9" fill="#818cf8" />
-    <rect x="916.9" y="145" width="10.7" height="9" fill="#f43f5e" />
-    <rect x="927.6" y="145" width="7.0" height="9" fill="#fb923c" />
-    <rect x="934.7" y="145" width="8.4" height="9" fill="#facc15" />
-    <rect x="943.1" y="145" width="13.2" height="9" fill="#2dd4bf" />
-    <rect x="956.3" y="145" width="3.5" height="9" fill="#4ade80" />
+    <rect x="900.0" y="145" width="7.7" height="9" fill="#38bdf8" />
+    <rect x="907.7" y="145" width="3.6" height="9" fill="#a855f7" />
+    <rect x="911.3" y="145" width="8.8" height="9" fill="#818cf8" />
+    <rect x="920.1" y="145" width="17.0" height="9" fill="#f43f5e" />
+    <rect x="937.0" y="145" width="4.6" height="9" fill="#fb923c" />
+    <rect x="941.6" y="145" width="8.6" height="9" fill="#facc15" />
+    <rect x="950.2" y="145" width="9.9" height="9" fill="#2dd4bf" />
+    <rect x="960.1" y="145" width="1.8" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">67.9</text>
+    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.3</text>
   </g>
   <g transform="translate(0, 722)">
     <rect x="20" y="0" width="1080" height="184" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -555,48 +571,48 @@
     <rect x="1003.8" y="72" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="1013.8" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="582" y="102" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">lite-signal v1.6.0</text>
-    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.4</text>
+    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">$mol_wire v1.0.1859</text>
+    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+2.4</text>
     <rect x="900" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-ssr-apps-0"><rect x="900" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-ssr-apps-0)">
-    <rect x="900.0" y="93" width="12.3" height="9" fill="#38bdf8" />
-    <rect x="912.3" y="93" width="8.8" height="9" fill="#818cf8" />
-    <rect x="921.1" y="93" width="9.6" height="9" fill="#f43f5e" />
-    <rect x="930.7" y="93" width="8.8" height="9" fill="#fb923c" />
-    <rect x="939.5" y="93" width="15.1" height="9" fill="#facc15" />
-    <rect x="954.7" y="93" width="9.9" height="9" fill="#2dd4bf" />
-    <rect x="964.6" y="93" width="1.8" height="9" fill="#4ade80" />
+    <rect x="900.0" y="93" width="9.8" height="9" fill="#38bdf8" />
+    <rect x="909.8" y="93" width="8.8" height="9" fill="#818cf8" />
+    <rect x="918.6" y="93" width="15.0" height="9" fill="#f43f5e" />
+    <rect x="933.5" y="93" width="1.4" height="9" fill="#fb923c" />
+    <rect x="935.0" y="93" width="17.6" height="9" fill="#facc15" />
+    <rect x="952.6" y="93" width="9.9" height="9" fill="#2dd4bf" />
+    <rect x="962.5" y="93" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.4</text>
+    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.0</text>
     <text x="582" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol_wire v1.0.1859</text>
+    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
     <rect x="900" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-ssr-apps-1"><rect x="900" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-ssr-apps-1)">
-    <rect x="900.0" y="119" width="9.8" height="9" fill="#38bdf8" />
-    <rect x="909.8" y="119" width="8.8" height="9" fill="#818cf8" />
-    <rect x="918.6" y="119" width="15.0" height="9" fill="#f43f5e" />
-    <rect x="933.5" y="119" width="1.4" height="9" fill="#fb923c" />
-    <rect x="935.0" y="119" width="17.6" height="9" fill="#facc15" />
-    <rect x="952.6" y="119" width="9.9" height="9" fill="#2dd4bf" />
-    <rect x="962.5" y="119" width="3.5" height="9" fill="#4ade80" />
+    <rect x="900.0" y="119" width="12.2" height="9" fill="#38bdf8" />
+    <rect x="912.2" y="119" width="8.8" height="9" fill="#818cf8" />
+    <rect x="921.0" y="119" width="10.7" height="9" fill="#f43f5e" />
+    <rect x="931.7" y="119" width="7.0" height="9" fill="#fb923c" />
+    <rect x="938.7" y="119" width="8.4" height="9" fill="#facc15" />
+    <rect x="947.1" y="119" width="13.2" height="9" fill="#2dd4bf" />
+    <rect x="960.3" y="119" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.0</text>
+    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">72.6</text>
     <text x="582" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="900" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-ssr-apps-2"><rect x="900" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-ssr-apps-2)">
-    <rect x="900.0" y="145" width="12.2" height="9" fill="#38bdf8" />
-    <rect x="912.2" y="145" width="8.8" height="9" fill="#818cf8" />
-    <rect x="921.0" y="145" width="10.7" height="9" fill="#f43f5e" />
-    <rect x="931.7" y="145" width="7.0" height="9" fill="#fb923c" />
-    <rect x="938.7" y="145" width="8.4" height="9" fill="#facc15" />
-    <rect x="947.1" y="145" width="13.2" height="9" fill="#2dd4bf" />
-    <rect x="960.3" y="145" width="3.5" height="9" fill="#4ade80" />
+    <rect x="900.0" y="145" width="11.5" height="9" fill="#38bdf8" />
+    <rect x="911.5" y="145" width="8.8" height="9" fill="#818cf8" />
+    <rect x="920.3" y="145" width="17.0" height="9" fill="#f43f5e" />
+    <rect x="937.3" y="145" width="4.6" height="9" fill="#fb923c" />
+    <rect x="941.9" y="145" width="8.6" height="9" fill="#facc15" />
+    <rect x="950.5" y="145" width="9.9" height="9" fill="#2dd4bf" />
+    <rect x="960.4" y="145" width="1.8" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">72.6</text>
+    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.7</text>
   </g>
   <g transform="translate(0, 920)">
     <rect x="20" y="0" width="1080" height="184" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -630,48 +646,51 @@
     <rect x="453.99999999999994" y="72" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="463.99999999999994" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="38" y="102" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">lite-signal v1.6.0</text>
-    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.4</text>
+    <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@pravosleva/reactive-engine v3.0.7-beta.3</text>
+    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.2</text>
     <rect x="356" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-realtime-telemetry-0"><rect x="356" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-realtime-telemetry-0)">
-    <rect x="356.0" y="93" width="16.4" height="9" fill="#38bdf8" />
-    <rect x="372.4" y="93" width="13.2" height="9" fill="#818cf8" />
-    <rect x="385.6" y="93" width="1.9" height="9" fill="#f43f5e" />
-    <rect x="387.5" y="93" width="17.6" height="9" fill="#fb923c" />
-    <rect x="405.1" y="93" width="7.6" height="9" fill="#facc15" />
-    <rect x="412.7" y="93" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="416.0" y="93" width="1.8" height="9" fill="#4ade80" />
+    <rect x="356.0" y="93" width="17.6" height="9" fill="#38bdf8" />
+    <rect x="373.6" y="93" width="13.2" height="9" fill="#a855f7" />
+    <rect x="386.8" y="93" width="13.2" height="9" fill="#818cf8" />
+    <rect x="400.0" y="93" width="1.7" height="9" fill="#f43f5e" />
+    <rect x="401.7" y="93" width="17.6" height="9" fill="#fb923c" />
+    <rect x="419.3" y="93" width="3.6" height="9" fill="#facc15" />
+    <rect x="423.0" y="93" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="426.3" y="93" width="4.4" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.2</text>
+    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">84.9</text>
     <text x="38" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
+    <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
     <rect x="356" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-realtime-telemetry-1"><rect x="356" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-realtime-telemetry-1)">
-    <rect x="356.0" y="119" width="17.6" height="9" fill="#38bdf8" />
-    <rect x="373.6" y="119" width="13.2" height="9" fill="#818cf8" />
-    <rect x="386.8" y="119" width="1.7" height="9" fill="#f43f5e" />
-    <rect x="388.5" y="119" width="17.6" height="9" fill="#fb923c" />
-    <rect x="406.1" y="119" width="3.6" height="9" fill="#facc15" />
-    <rect x="409.7" y="119" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="413.0" y="119" width="4.4" height="9" fill="#4ade80" />
+    <rect x="356.0" y="119" width="16.2" height="9" fill="#38bdf8" />
+    <rect x="372.2" y="119" width="16.8" height="9" fill="#a855f7" />
+    <rect x="389.0" y="119" width="13.2" height="9" fill="#818cf8" />
+    <rect x="402.2" y="119" width="2.1" height="9" fill="#f43f5e" />
+    <rect x="404.3" y="119" width="14.1" height="9" fill="#fb923c" />
+    <rect x="418.4" y="119" width="4.2" height="9" fill="#facc15" />
+    <rect x="422.6" y="119" width="4.4" height="9" fill="#2dd4bf" />
+    <rect x="427.0" y="119" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">69.8</text>
+    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">84.7</text>
     <text x="38" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="356" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-realtime-telemetry-2"><rect x="356" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-realtime-telemetry-2)">
-    <rect x="356.0" y="145" width="16.2" height="9" fill="#38bdf8" />
-    <rect x="372.2" y="145" width="13.2" height="9" fill="#818cf8" />
-    <rect x="385.4" y="145" width="2.1" height="9" fill="#f43f5e" />
-    <rect x="387.6" y="145" width="14.1" height="9" fill="#fb923c" />
-    <rect x="401.6" y="145" width="4.2" height="9" fill="#facc15" />
-    <rect x="405.8" y="145" width="4.4" height="9" fill="#2dd4bf" />
-    <rect x="410.2" y="145" width="3.5" height="9" fill="#4ade80" />
+    <rect x="356.0" y="145" width="15.4" height="9" fill="#38bdf8" />
+    <rect x="371.4" y="145" width="14.3" height="9" fill="#a855f7" />
+    <rect x="385.6" y="145" width="13.2" height="9" fill="#818cf8" />
+    <rect x="398.8" y="145" width="3.4" height="9" fill="#f43f5e" />
+    <rect x="402.2" y="145" width="9.2" height="9" fill="#fb923c" />
+    <rect x="411.4" y="145" width="4.3" height="9" fill="#facc15" />
+    <rect x="415.7" y="145" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="419.0" y="145" width="1.8" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">65.6</text>
+    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">73.6</text>
     <line x1="560" y1="44" x2="560" y2="170" stroke="#21262d" stroke-width="1" />
     <rect x="585" y="43" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="589.5" cy="53.8" r="0.8" fill="#10b981" />
@@ -700,45 +719,48 @@
     <rect x="1003.8" y="72" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="1013.8" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="582" y="102" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">lite-signal v1.6.0</text>
-    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+1.3</text>
+    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@pravosleva/reactive-engine v3.0.7-beta.3</text>
+    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+1.1</text>
     <rect x="900" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-realtime-telemetry-0"><rect x="900" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-realtime-telemetry-0)">
-    <rect x="900.0" y="93" width="12.3" height="9" fill="#38bdf8" />
-    <rect x="912.3" y="93" width="8.8" height="9" fill="#818cf8" />
-    <rect x="921.1" y="93" width="5.8" height="9" fill="#f43f5e" />
-    <rect x="926.9" y="93" width="22.0" height="9" fill="#fb923c" />
-    <rect x="948.9" y="93" width="7.6" height="9" fill="#facc15" />
-    <rect x="956.5" y="93" width="1.8" height="9" fill="#4ade80" />
+    <rect x="900.0" y="93" width="13.2" height="9" fill="#38bdf8" />
+    <rect x="913.2" y="93" width="13.2" height="9" fill="#a855f7" />
+    <rect x="926.4" y="93" width="8.8" height="9" fill="#818cf8" />
+    <rect x="935.2" y="93" width="5.1" height="9" fill="#f43f5e" />
+    <rect x="940.4" y="93" width="22.0" height="9" fill="#fb923c" />
+    <rect x="962.4" y="93" width="3.6" height="9" fill="#facc15" />
+    <rect x="966.0" y="93" width="4.4" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">66.2</text>
+    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">80.0</text>
     <text x="582" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
+    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
     <rect x="900" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-realtime-telemetry-1"><rect x="900" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-realtime-telemetry-1)">
-    <rect x="900.0" y="119" width="13.2" height="9" fill="#38bdf8" />
-    <rect x="913.2" y="119" width="8.8" height="9" fill="#818cf8" />
-    <rect x="922.0" y="119" width="5.1" height="9" fill="#f43f5e" />
-    <rect x="927.1" y="119" width="22.0" height="9" fill="#fb923c" />
-    <rect x="949.1" y="119" width="3.6" height="9" fill="#facc15" />
-    <rect x="952.7" y="119" width="4.4" height="9" fill="#4ade80" />
+    <rect x="900.0" y="119" width="12.2" height="9" fill="#38bdf8" />
+    <rect x="912.2" y="119" width="16.8" height="9" fill="#a855f7" />
+    <rect x="928.9" y="119" width="8.8" height="9" fill="#818cf8" />
+    <rect x="937.7" y="119" width="6.4" height="9" fill="#f43f5e" />
+    <rect x="944.2" y="119" width="17.6" height="9" fill="#fb923c" />
+    <rect x="961.7" y="119" width="4.2" height="9" fill="#facc15" />
+    <rect x="965.9" y="119" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">64.9</text>
+    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">78.9</text>
     <text x="582" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="900" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-realtime-telemetry-2"><rect x="900" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-realtime-telemetry-2)">
-    <rect x="900.0" y="145" width="12.2" height="9" fill="#38bdf8" />
-    <rect x="912.2" y="145" width="8.8" height="9" fill="#818cf8" />
-    <rect x="921.0" y="145" width="6.4" height="9" fill="#f43f5e" />
-    <rect x="927.4" y="145" width="17.6" height="9" fill="#fb923c" />
-    <rect x="945.0" y="145" width="4.2" height="9" fill="#facc15" />
-    <rect x="949.2" y="145" width="3.5" height="9" fill="#4ade80" />
+    <rect x="900.0" y="145" width="11.5" height="9" fill="#38bdf8" />
+    <rect x="911.5" y="145" width="14.3" height="9" fill="#a855f7" />
+    <rect x="925.8" y="145" width="8.8" height="9" fill="#818cf8" />
+    <rect x="934.6" y="145" width="10.2" height="9" fill="#f43f5e" />
+    <rect x="944.8" y="145" width="11.4" height="9" fill="#fb923c" />
+    <rect x="956.2" y="145" width="4.3" height="9" fill="#facc15" />
+    <rect x="960.5" y="145" width="1.8" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">59.9</text>
+    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.8</text>
   </g>
   <g transform="translate(0, 1118)">
     <rect x="20" y="0" width="1080" height="184" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -772,48 +794,51 @@
     <rect x="454.00000000000006" y="72" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="464.00000000000006" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="38" y="102" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@pravosleva/reactive-engine v3.0.7-beta.3</text>
-    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.3</text>
+    <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core v22.3.0</text>
+    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+1.2</text>
     <rect x="356" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-massive-grid-0"><rect x="356" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-massive-grid-0)">
-    <rect x="356.0" y="93" width="17.6" height="9" fill="#38bdf8" />
-    <rect x="373.6" y="93" width="17.6" height="9" fill="#818cf8" />
-    <rect x="391.2" y="93" width="8.5" height="9" fill="#f43f5e" />
-    <rect x="399.7" y="93" width="8.8" height="9" fill="#fb923c" />
-    <rect x="408.5" y="93" width="1.8" height="9" fill="#facc15" />
-    <rect x="410.3" y="93" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="413.6" y="93" width="4.4" height="9" fill="#4ade80" />
+    <rect x="356.0" y="93" width="16.2" height="9" fill="#38bdf8" />
+    <rect x="372.2" y="93" width="8.4" height="9" fill="#a855f7" />
+    <rect x="380.6" y="93" width="17.6" height="9" fill="#818cf8" />
+    <rect x="398.2" y="93" width="10.7" height="9" fill="#f43f5e" />
+    <rect x="408.9" y="93" width="7.0" height="9" fill="#fb923c" />
+    <rect x="416.0" y="93" width="2.1" height="9" fill="#facc15" />
+    <rect x="418.1" y="93" width="4.4" height="9" fill="#2dd4bf" />
+    <rect x="422.5" y="93" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.5</text>
+    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">79.5</text>
     <text x="38" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
     <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="356" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-massive-grid-1"><rect x="356" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-massive-grid-1)">
     <rect x="356.0" y="119" width="15.4" height="9" fill="#38bdf8" />
-    <rect x="371.4" y="119" width="17.6" height="9" fill="#818cf8" />
-    <rect x="389.0" y="119" width="17.0" height="9" fill="#f43f5e" />
-    <rect x="406.0" y="119" width="4.6" height="9" fill="#fb923c" />
-    <rect x="410.5" y="119" width="2.2" height="9" fill="#facc15" />
-    <rect x="412.7" y="119" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="416.0" y="119" width="1.8" height="9" fill="#4ade80" />
+    <rect x="371.4" y="119" width="7.1" height="9" fill="#a855f7" />
+    <rect x="378.5" y="119" width="17.6" height="9" fill="#818cf8" />
+    <rect x="396.1" y="119" width="17.0" height="9" fill="#f43f5e" />
+    <rect x="413.1" y="119" width="4.6" height="9" fill="#fb923c" />
+    <rect x="417.7" y="119" width="2.2" height="9" fill="#facc15" />
+    <rect x="419.8" y="119" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="423.1" y="119" width="1.8" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.2</text>
+    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">78.3</text>
     <text x="38" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
     <rect x="356" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-massive-grid-2"><rect x="356" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-massive-grid-2)">
-    <rect x="356.0" y="145" width="16.2" height="9" fill="#38bdf8" />
-    <rect x="372.2" y="145" width="17.6" height="9" fill="#818cf8" />
-    <rect x="389.8" y="145" width="10.7" height="9" fill="#f43f5e" />
-    <rect x="400.5" y="145" width="7.0" height="9" fill="#fb923c" />
-    <rect x="407.6" y="145" width="2.1" height="9" fill="#facc15" />
-    <rect x="409.7" y="145" width="4.4" height="9" fill="#2dd4bf" />
-    <rect x="414.1" y="145" width="3.5" height="9" fill="#4ade80" />
+    <rect x="356.0" y="145" width="17.6" height="9" fill="#38bdf8" />
+    <rect x="373.6" y="145" width="6.6" height="9" fill="#a855f7" />
+    <rect x="380.2" y="145" width="17.6" height="9" fill="#818cf8" />
+    <rect x="397.8" y="145" width="8.5" height="9" fill="#f43f5e" />
+    <rect x="406.3" y="145" width="8.8" height="9" fill="#fb923c" />
+    <rect x="415.1" y="145" width="1.8" height="9" fill="#facc15" />
+    <rect x="417.0" y="145" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="420.3" y="145" width="4.4" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.0</text>
+    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">78.0</text>
     <line x1="560" y1="44" x2="560" y2="170" stroke="#21262d" stroke-width="1" />
     <rect x="585" y="43" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="589.5" cy="53.8" r="0.8" fill="#10b981" />
@@ -843,44 +868,47 @@
     <text x="1008" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="582" y="102" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
     <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@vue/reactivity v3.5.46</text>
-    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.1</text>
+    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+3.4</text>
     <rect x="900" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-massive-grid-0"><rect x="900" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-massive-grid-0)">
     <rect x="900.0" y="93" width="7.7" height="9" fill="#38bdf8" />
-    <rect x="907.7" y="93" width="13.2" height="9" fill="#818cf8" />
-    <rect x="920.9" y="93" width="27.2" height="9" fill="#f43f5e" />
-    <rect x="948.1" y="93" width="6.9" height="9" fill="#fb923c" />
-    <rect x="954.9" y="93" width="2.2" height="9" fill="#facc15" />
-    <rect x="957.1" y="93" width="1.8" height="9" fill="#4ade80" />
+    <rect x="907.7" y="93" width="7.1" height="9" fill="#a855f7" />
+    <rect x="914.8" y="93" width="13.2" height="9" fill="#818cf8" />
+    <rect x="928.0" y="93" width="27.2" height="9" fill="#f43f5e" />
+    <rect x="955.2" y="93" width="6.9" height="9" fill="#fb923c" />
+    <rect x="962.1" y="93" width="2.2" height="9" fill="#facc15" />
+    <rect x="964.2" y="93" width="1.8" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">66.9</text>
+    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.0</text>
     <text x="582" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">alien-signals v3.2.1</text>
+    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
     <rect x="900" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-massive-grid-1"><rect x="900" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-massive-grid-1)">
-    <rect x="900.0" y="119" width="4.9" height="9" fill="#38bdf8" />
-    <rect x="904.9" y="119" width="5.3" height="9" fill="#818cf8" />
-    <rect x="910.2" y="119" width="35.2" height="9" fill="#f43f5e" />
-    <rect x="945.4" y="119" width="10.4" height="9" fill="#fb923c" />
-    <rect x="955.8" y="119" width="2.1" height="9" fill="#facc15" />
-    <rect x="957.9" y="119" width="0.9" height="9" fill="#4ade80" />
+    <rect x="900.0" y="119" width="8.1" height="9" fill="#38bdf8" />
+    <rect x="908.1" y="119" width="8.4" height="9" fill="#a855f7" />
+    <rect x="916.5" y="119" width="13.2" height="9" fill="#818cf8" />
+    <rect x="929.7" y="119" width="17.1" height="9" fill="#f43f5e" />
+    <rect x="946.8" y="119" width="10.5" height="9" fill="#fb923c" />
+    <rect x="957.4" y="119" width="2.1" height="9" fill="#facc15" />
+    <rect x="959.5" y="119" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">66.8</text>
+    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">71.6</text>
     <text x="582" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">lite-signal v1.6.0</text>
+    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
     <rect x="900" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-massive-grid-2"><rect x="900" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-massive-grid-2)">
-    <rect x="900.0" y="145" width="8.2" height="9" fill="#38bdf8" />
-    <rect x="908.2" y="145" width="13.2" height="9" fill="#818cf8" />
-    <rect x="921.4" y="145" width="15.4" height="9" fill="#f43f5e" />
-    <rect x="936.8" y="145" width="13.2" height="9" fill="#fb923c" />
-    <rect x="950.0" y="145" width="3.8" height="9" fill="#facc15" />
-    <rect x="953.8" y="145" width="1.8" height="9" fill="#4ade80" />
+    <rect x="900.0" y="145" width="8.8" height="9" fill="#38bdf8" />
+    <rect x="908.8" y="145" width="6.6" height="9" fill="#a855f7" />
+    <rect x="915.4" y="145" width="13.2" height="9" fill="#818cf8" />
+    <rect x="928.6" y="145" width="13.6" height="9" fill="#f43f5e" />
+    <rect x="942.3" y="145" width="13.2" height="9" fill="#fb923c" />
+    <rect x="955.5" y="145" width="1.8" height="9" fill="#facc15" />
+    <rect x="957.3" y="145" width="4.4" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">63.1</text>
+    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.1</text>
   </g>
   <g transform="translate(0, 1316)">
     <rect x="20" y="0" width="1080" height="184" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -914,44 +942,47 @@
     <text x="458.2" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 10%</text>
     <text x="38" y="102" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
     <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@pravosleva/reactive-engine v3.0.7-beta.3</text>
-    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+4.9</text>
+    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+2.8</text>
     <rect x="356" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-canvas-node-editor-0"><rect x="356" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-canvas-node-editor-0)">
     <rect x="356.0" y="93" width="17.6" height="9" fill="#38bdf8" />
-    <rect x="373.6" y="93" width="17.6" height="9" fill="#818cf8" />
-    <rect x="391.2" y="93" width="1.7" height="9" fill="#f43f5e" />
-    <rect x="392.9" y="93" width="17.6" height="9" fill="#fb923c" />
-    <rect x="410.5" y="93" width="1.8" height="9" fill="#facc15" />
-    <rect x="412.3" y="93" width="8.8" height="9" fill="#4ade80" />
+    <rect x="373.6" y="93" width="13.2" height="9" fill="#a855f7" />
+    <rect x="386.8" y="93" width="17.6" height="9" fill="#818cf8" />
+    <rect x="404.4" y="93" width="1.7" height="9" fill="#f43f5e" />
+    <rect x="406.1" y="93" width="17.6" height="9" fill="#fb923c" />
+    <rect x="423.7" y="93" width="1.8" height="9" fill="#facc15" />
+    <rect x="425.6" y="93" width="8.8" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">74.0</text>
+    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">89.1</text>
     <text x="38" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">lite-signal v1.6.0</text>
+    <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
     <rect x="356" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-canvas-node-editor-1"><rect x="356" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-canvas-node-editor-1)">
-    <rect x="356.0" y="119" width="16.4" height="9" fill="#38bdf8" />
-    <rect x="372.4" y="119" width="17.6" height="9" fill="#818cf8" />
-    <rect x="390.0" y="119" width="1.9" height="9" fill="#f43f5e" />
-    <rect x="391.9" y="119" width="17.6" height="9" fill="#fb923c" />
-    <rect x="409.5" y="119" width="3.8" height="9" fill="#facc15" />
-    <rect x="413.3" y="119" width="3.5" height="9" fill="#4ade80" />
+    <rect x="356.0" y="119" width="16.2" height="9" fill="#38bdf8" />
+    <rect x="372.2" y="119" width="16.8" height="9" fill="#a855f7" />
+    <rect x="389.0" y="119" width="17.6" height="9" fill="#818cf8" />
+    <rect x="406.6" y="119" width="2.1" height="9" fill="#f43f5e" />
+    <rect x="408.7" y="119" width="14.1" height="9" fill="#fb923c" />
+    <rect x="422.8" y="119" width="2.1" height="9" fill="#facc15" />
+    <rect x="424.9" y="119" width="7.0" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">69.1</text>
+    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">86.3</text>
     <text x="38" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="356" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-canvas-node-editor-2"><rect x="356" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-canvas-node-editor-2)">
-    <rect x="356.0" y="145" width="16.2" height="9" fill="#38bdf8" />
-    <rect x="372.2" y="145" width="17.6" height="9" fill="#818cf8" />
-    <rect x="389.8" y="145" width="2.1" height="9" fill="#f43f5e" />
-    <rect x="392.0" y="145" width="14.1" height="9" fill="#fb923c" />
-    <rect x="406.0" y="145" width="2.1" height="9" fill="#facc15" />
-    <rect x="408.1" y="145" width="7.0" height="9" fill="#4ade80" />
+    <rect x="356.0" y="145" width="15.4" height="9" fill="#38bdf8" />
+    <rect x="371.4" y="145" width="14.3" height="9" fill="#a855f7" />
+    <rect x="385.6" y="145" width="17.6" height="9" fill="#818cf8" />
+    <rect x="403.2" y="145" width="3.4" height="9" fill="#f43f5e" />
+    <rect x="406.6" y="145" width="9.2" height="9" fill="#fb923c" />
+    <rect x="415.8" y="145" width="2.2" height="9" fill="#facc15" />
+    <rect x="417.9" y="145" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">67.3</text>
+    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">74.4</text>
     <line x1="560" y1="44" x2="560" y2="170" stroke="#21262d" stroke-width="1" />
     <rect x="585" y="43" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="589.5" cy="53.8" r="0.8" fill="#10b981" />
@@ -981,44 +1012,47 @@
     <text x="1008" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="582" y="102" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
     <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@pravosleva/reactive-engine v3.0.7-beta.3</text>
-    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.4</text>
+    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.5</text>
     <rect x="900" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-canvas-node-editor-0"><rect x="900" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-canvas-node-editor-0)">
     <rect x="900.0" y="93" width="8.8" height="9" fill="#38bdf8" />
-    <rect x="908.8" y="93" width="13.2" height="9" fill="#818cf8" />
-    <rect x="922.0" y="93" width="6.8" height="9" fill="#f43f5e" />
-    <rect x="928.8" y="93" width="22.0" height="9" fill="#fb923c" />
-    <rect x="950.8" y="93" width="1.8" height="9" fill="#facc15" />
-    <rect x="952.6" y="93" width="4.4" height="9" fill="#4ade80" />
+    <rect x="908.8" y="93" width="13.2" height="9" fill="#a855f7" />
+    <rect x="922.0" y="93" width="13.2" height="9" fill="#818cf8" />
+    <rect x="935.2" y="93" width="6.8" height="9" fill="#f43f5e" />
+    <rect x="942.1" y="93" width="22.0" height="9" fill="#fb923c" />
+    <rect x="964.1" y="93" width="1.8" height="9" fill="#facc15" />
+    <rect x="965.9" y="93" width="4.4" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">64.8</text>
+    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">79.9</text>
     <text x="582" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">lite-signal v1.6.0</text>
+    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
     <rect x="900" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-canvas-node-editor-1"><rect x="900" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-canvas-node-editor-1)">
-    <rect x="900.0" y="119" width="8.2" height="9" fill="#38bdf8" />
-    <rect x="908.2" y="119" width="13.2" height="9" fill="#818cf8" />
-    <rect x="921.4" y="119" width="7.7" height="9" fill="#f43f5e" />
-    <rect x="929.1" y="119" width="22.0" height="9" fill="#fb923c" />
-    <rect x="951.1" y="119" width="3.8" height="9" fill="#facc15" />
-    <rect x="954.9" y="119" width="1.8" height="9" fill="#4ade80" />
+    <rect x="900.0" y="119" width="8.1" height="9" fill="#38bdf8" />
+    <rect x="908.1" y="119" width="16.8" height="9" fill="#a855f7" />
+    <rect x="924.9" y="119" width="13.2" height="9" fill="#818cf8" />
+    <rect x="938.1" y="119" width="8.6" height="9" fill="#f43f5e" />
+    <rect x="946.6" y="119" width="17.6" height="9" fill="#fb923c" />
+    <rect x="964.2" y="119" width="2.1" height="9" fill="#facc15" />
+    <rect x="966.3" y="119" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">64.4</text>
+    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">79.4</text>
     <text x="582" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="900" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-canvas-node-editor-2"><rect x="900" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-canvas-node-editor-2)">
-    <rect x="900.0" y="145" width="8.1" height="9" fill="#38bdf8" />
-    <rect x="908.1" y="145" width="13.2" height="9" fill="#818cf8" />
-    <rect x="921.3" y="145" width="8.6" height="9" fill="#f43f5e" />
-    <rect x="929.9" y="145" width="17.6" height="9" fill="#fb923c" />
-    <rect x="947.5" y="145" width="2.1" height="9" fill="#facc15" />
-    <rect x="949.6" y="145" width="3.5" height="9" fill="#4ade80" />
+    <rect x="900.0" y="145" width="7.7" height="9" fill="#38bdf8" />
+    <rect x="907.7" y="145" width="14.3" height="9" fill="#a855f7" />
+    <rect x="921.9" y="145" width="13.2" height="9" fill="#818cf8" />
+    <rect x="935.1" y="145" width="13.6" height="9" fill="#f43f5e" />
+    <rect x="948.7" y="145" width="11.4" height="9" fill="#fb923c" />
+    <rect x="960.2" y="145" width="2.2" height="9" fill="#facc15" />
+    <rect x="962.3" y="145" width="1.8" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">60.3</text>
+    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">72.8</text>
   </g>
   <g transform="translate(0, 1514)">
     <rect x="20" y="0" width="1080" height="184" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -1052,48 +1086,50 @@
     <rect x="454" y="72" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="464" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 10%</text>
     <text x="38" y="102" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">lite-signal v1.6.0</text>
-    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+1.8</text>
+    <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@pravosleva/reactive-engine v3.0.7-beta.3</text>
+    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.3</text>
     <rect x="356" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-offline-local-first-0"><rect x="356" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-offline-local-first-0)">
-    <rect x="356.0" y="93" width="16.4" height="9" fill="#38bdf8" />
-    <rect x="372.4" y="93" width="17.6" height="9" fill="#818cf8" />
-    <rect x="390.0" y="93" width="1.9" height="9" fill="#f43f5e" />
-    <rect x="391.9" y="93" width="8.8" height="9" fill="#fb923c" />
-    <rect x="400.7" y="93" width="15.1" height="9" fill="#facc15" />
-    <rect x="415.9" y="93" width="6.6" height="9" fill="#2dd4bf" />
-    <rect x="422.5" y="93" width="3.5" height="9" fill="#4ade80" />
+    <rect x="356.0" y="93" width="17.6" height="9" fill="#38bdf8" />
+    <rect x="373.6" y="93" width="3.3" height="9" fill="#a855f7" />
+    <rect x="376.9" y="93" width="17.6" height="9" fill="#818cf8" />
+    <rect x="394.5" y="93" width="1.7" height="9" fill="#f43f5e" />
+    <rect x="396.2" y="93" width="8.8" height="9" fill="#fb923c" />
+    <rect x="405.0" y="93" width="7.3" height="9" fill="#facc15" />
+    <rect x="412.3" y="93" width="6.6" height="9" fill="#2dd4bf" />
+    <rect x="418.9" y="93" width="8.8" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">79.5</text>
+    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">81.5</text>
     <text x="38" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
+    <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
     <rect x="356" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-offline-local-first-1"><rect x="356" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-offline-local-first-1)">
-    <rect x="356.0" y="119" width="17.6" height="9" fill="#38bdf8" />
-    <rect x="373.6" y="119" width="17.6" height="9" fill="#818cf8" />
-    <rect x="391.2" y="119" width="1.7" height="9" fill="#f43f5e" />
-    <rect x="392.9" y="119" width="8.8" height="9" fill="#fb923c" />
-    <rect x="401.7" y="119" width="7.3" height="9" fill="#facc15" />
-    <rect x="409.0" y="119" width="6.6" height="9" fill="#2dd4bf" />
-    <rect x="415.6" y="119" width="8.8" height="9" fill="#4ade80" />
+    <rect x="356.0" y="119" width="16.2" height="9" fill="#38bdf8" />
+    <rect x="372.2" y="119" width="4.2" height="9" fill="#a855f7" />
+    <rect x="376.4" y="119" width="17.6" height="9" fill="#818cf8" />
+    <rect x="394.0" y="119" width="2.1" height="9" fill="#f43f5e" />
+    <rect x="396.2" y="119" width="7.0" height="9" fill="#fb923c" />
+    <rect x="403.2" y="119" width="8.4" height="9" fill="#facc15" />
+    <rect x="411.6" y="119" width="8.8" height="9" fill="#2dd4bf" />
+    <rect x="420.4" y="119" width="7.0" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">77.7</text>
+    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">81.2</text>
     <text x="38" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol_wire v1.0.1859</text>
     <rect x="356" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-offline-local-first-2"><rect x="356" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-offline-local-first-2)">
-    <rect x="356.0" y="145" width="16.2" height="9" fill="#38bdf8" />
-    <rect x="372.2" y="145" width="17.6" height="9" fill="#818cf8" />
-    <rect x="389.8" y="145" width="2.1" height="9" fill="#f43f5e" />
-    <rect x="392.0" y="145" width="7.0" height="9" fill="#fb923c" />
-    <rect x="399.0" y="145" width="8.4" height="9" fill="#facc15" />
-    <rect x="407.4" y="145" width="8.8" height="9" fill="#2dd4bf" />
-    <rect x="416.2" y="145" width="7.0" height="9" fill="#4ade80" />
+    <rect x="356.0" y="145" width="13.0" height="9" fill="#38bdf8" />
+    <rect x="369.0" y="145" width="17.6" height="9" fill="#818cf8" />
+    <rect x="386.6" y="145" width="3.0" height="9" fill="#f43f5e" />
+    <rect x="389.6" y="145" width="1.4" height="9" fill="#fb923c" />
+    <rect x="391.0" y="145" width="17.6" height="9" fill="#facc15" />
+    <rect x="408.6" y="145" width="6.6" height="9" fill="#2dd4bf" />
+    <rect x="415.2" y="145" width="7.0" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">76.4</text>
+    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.6</text>
     <line x1="560" y1="44" x2="560" y2="170" stroke="#21262d" stroke-width="1" />
     <rect x="585" y="43" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="589.5" cy="53.8" r="0.8" fill="#10b981" />
@@ -1123,48 +1159,51 @@
     <rect x="997.9999999999999" y="72" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="1007.9999999999999" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="582" y="102" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">lite-signal v1.6.0</text>
-    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+3.6</text>
+    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core v22.3.0</text>
+    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+1.2</text>
     <rect x="900" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-offline-local-first-0"><rect x="900" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-offline-local-first-0)">
-    <rect x="900.0" y="93" width="8.2" height="9" fill="#38bdf8" />
-    <rect x="908.2" y="93" width="13.2" height="9" fill="#818cf8" />
-    <rect x="921.4" y="93" width="9.6" height="9" fill="#f43f5e" />
-    <rect x="931.0" y="93" width="13.2" height="9" fill="#fb923c" />
-    <rect x="944.2" y="93" width="15.1" height="9" fill="#facc15" />
-    <rect x="959.4" y="93" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="962.7" y="93" width="1.8" height="9" fill="#4ade80" />
+    <rect x="900.0" y="93" width="8.1" height="9" fill="#38bdf8" />
+    <rect x="908.1" y="93" width="4.2" height="9" fill="#a855f7" />
+    <rect x="912.3" y="93" width="13.2" height="9" fill="#818cf8" />
+    <rect x="925.5" y="93" width="10.7" height="9" fill="#f43f5e" />
+    <rect x="936.2" y="93" width="10.5" height="9" fill="#fb923c" />
+    <rect x="946.8" y="93" width="8.4" height="9" fill="#facc15" />
+    <rect x="955.2" y="93" width="4.4" height="9" fill="#2dd4bf" />
+    <rect x="959.6" y="93" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">73.2</text>
+    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">71.7</text>
     <text x="582" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol_wire v1.0.1859</text>
+    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
     <rect x="900" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-offline-local-first-1"><rect x="900" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-offline-local-first-1)">
-    <rect x="900.0" y="119" width="6.5" height="9" fill="#38bdf8" />
-    <rect x="906.5" y="119" width="13.2" height="9" fill="#818cf8" />
-    <rect x="919.7" y="119" width="15.0" height="9" fill="#f43f5e" />
-    <rect x="934.7" y="119" width="2.2" height="9" fill="#fb923c" />
-    <rect x="936.8" y="119" width="17.6" height="9" fill="#facc15" />
-    <rect x="954.4" y="119" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="957.7" y="119" width="3.5" height="9" fill="#4ade80" />
+    <rect x="900.0" y="119" width="8.8" height="9" fill="#38bdf8" />
+    <rect x="908.8" y="119" width="3.3" height="9" fill="#a855f7" />
+    <rect x="912.1" y="119" width="13.2" height="9" fill="#818cf8" />
+    <rect x="925.3" y="119" width="8.5" height="9" fill="#f43f5e" />
+    <rect x="933.8" y="119" width="13.2" height="9" fill="#fb923c" />
+    <rect x="947.0" y="119" width="7.3" height="9" fill="#facc15" />
+    <rect x="954.3" y="119" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="957.6" y="119" width="4.4" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">69.6</text>
+    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.5</text>
     <text x="582" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="900" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-offline-local-first-2"><rect x="900" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-offline-local-first-2)">
-    <rect x="900.0" y="145" width="8.1" height="9" fill="#38bdf8" />
-    <rect x="908.1" y="145" width="13.2" height="9" fill="#818cf8" />
-    <rect x="921.3" y="145" width="10.7" height="9" fill="#f43f5e" />
-    <rect x="932.0" y="145" width="10.5" height="9" fill="#fb923c" />
-    <rect x="942.6" y="145" width="8.4" height="9" fill="#facc15" />
-    <rect x="951.0" y="145" width="4.4" height="9" fill="#2dd4bf" />
-    <rect x="955.4" y="145" width="3.5" height="9" fill="#4ade80" />
+    <rect x="900.0" y="145" width="7.7" height="9" fill="#38bdf8" />
+    <rect x="907.7" y="145" width="3.6" height="9" fill="#a855f7" />
+    <rect x="911.3" y="145" width="13.2" height="9" fill="#818cf8" />
+    <rect x="924.5" y="145" width="17.0" height="9" fill="#f43f5e" />
+    <rect x="941.4" y="145" width="6.9" height="9" fill="#fb923c" />
+    <rect x="948.3" y="145" width="8.6" height="9" fill="#facc15" />
+    <rect x="956.9" y="145" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="960.2" y="145" width="1.8" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">66.9</text>
+    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.4</text>
   </g>
   <g transform="translate(0, 1712)">
     <rect x="20" y="0" width="1080" height="184" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -1198,48 +1237,51 @@
     <rect x="459.8" y="72" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="469.8" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 10%</text>
     <text x="38" y="102" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">lite-signal v1.6.0</text>
-    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.3</text>
+    <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core v22.3.0</text>
+    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+1.1</text>
     <rect x="356" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-messenger-chat-rooms-0"><rect x="356" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-messenger-chat-rooms-0)">
-    <rect x="356.0" y="93" width="12.3" height="9" fill="#38bdf8" />
-    <rect x="368.3" y="93" width="13.2" height="9" fill="#818cf8" />
-    <rect x="381.5" y="93" width="7.7" height="9" fill="#f43f5e" />
-    <rect x="389.2" y="93" width="8.8" height="9" fill="#fb923c" />
-    <rect x="398.0" y="93" width="11.3" height="9" fill="#facc15" />
-    <rect x="409.4" y="93" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="412.7" y="93" width="3.5" height="9" fill="#4ade80" />
+    <rect x="356.0" y="93" width="12.2" height="9" fill="#38bdf8" />
+    <rect x="368.2" y="93" width="8.4" height="9" fill="#a855f7" />
+    <rect x="376.6" y="93" width="13.2" height="9" fill="#818cf8" />
+    <rect x="389.8" y="93" width="8.6" height="9" fill="#f43f5e" />
+    <rect x="398.3" y="93" width="7.0" height="9" fill="#fb923c" />
+    <rect x="405.4" y="93" width="6.3" height="9" fill="#facc15" />
+    <rect x="411.7" y="93" width="4.4" height="9" fill="#2dd4bf" />
+    <rect x="416.1" y="93" width="7.0" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">68.4</text>
+    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">76.3</text>
     <text x="38" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol_wire v1.0.1859</text>
+    <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
     <rect x="356" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-messenger-chat-rooms-1"><rect x="356" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-messenger-chat-rooms-1)">
-    <rect x="356.0" y="119" width="9.8" height="9" fill="#38bdf8" />
-    <rect x="365.8" y="119" width="13.2" height="9" fill="#818cf8" />
-    <rect x="379.0" y="119" width="12.0" height="9" fill="#f43f5e" />
-    <rect x="390.9" y="119" width="1.4" height="9" fill="#fb923c" />
-    <rect x="392.4" y="119" width="13.2" height="9" fill="#facc15" />
-    <rect x="405.6" y="119" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="408.9" y="119" width="7.0" height="9" fill="#4ade80" />
+    <rect x="356.0" y="119" width="13.2" height="9" fill="#38bdf8" />
+    <rect x="369.2" y="119" width="6.6" height="9" fill="#a855f7" />
+    <rect x="375.8" y="119" width="13.2" height="9" fill="#818cf8" />
+    <rect x="389.0" y="119" width="6.8" height="9" fill="#f43f5e" />
+    <rect x="395.8" y="119" width="8.8" height="9" fill="#fb923c" />
+    <rect x="404.6" y="119" width="5.4" height="9" fill="#facc15" />
+    <rect x="410.1" y="119" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="413.4" y="119" width="8.8" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">68.1</text>
+    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">75.2</text>
     <text x="38" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
+    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="356" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-messenger-chat-rooms-2"><rect x="356" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-messenger-chat-rooms-2)">
-    <rect x="356.0" y="145" width="13.2" height="9" fill="#38bdf8" />
-    <rect x="369.2" y="145" width="13.2" height="9" fill="#818cf8" />
-    <rect x="382.4" y="145" width="6.8" height="9" fill="#f43f5e" />
-    <rect x="389.2" y="145" width="8.8" height="9" fill="#fb923c" />
-    <rect x="398.0" y="145" width="5.4" height="9" fill="#facc15" />
-    <rect x="403.5" y="145" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="406.8" y="145" width="8.8" height="9" fill="#4ade80" />
+    <rect x="356.0" y="145" width="11.5" height="9" fill="#38bdf8" />
+    <rect x="367.5" y="145" width="7.1" height="9" fill="#a855f7" />
+    <rect x="374.7" y="145" width="13.2" height="9" fill="#818cf8" />
+    <rect x="387.9" y="145" width="13.6" height="9" fill="#f43f5e" />
+    <rect x="401.5" y="145" width="4.6" height="9" fill="#fb923c" />
+    <rect x="406.0" y="145" width="6.5" height="9" fill="#facc15" />
+    <rect x="412.5" y="145" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="415.8" y="145" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">67.7</text>
+    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">71.9</text>
     <line x1="560" y1="44" x2="560" y2="170" stroke="#21262d" stroke-width="1" />
     <rect x="585" y="43" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="589.5" cy="53.8" r="0.8" fill="#10b981" />
@@ -1269,48 +1311,51 @@
     <rect x="1003.8" y="72" width="7" height="7" rx="1.5" fill="#4ade80" />
     <text x="1013.8" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="582" y="102" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
-    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">lite-signal v1.6.0</text>
-    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+2.7</text>
+    <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@angular/core v22.3.0</text>
+    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+0.6</text>
     <rect x="900" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-messenger-chat-rooms-0"><rect x="900" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-messenger-chat-rooms-0)">
-    <rect x="900.0" y="93" width="8.2" height="9" fill="#38bdf8" />
-    <rect x="908.2" y="93" width="8.8" height="9" fill="#818cf8" />
-    <rect x="917.0" y="93" width="11.6" height="9" fill="#f43f5e" />
-    <rect x="928.6" y="93" width="13.2" height="9" fill="#fb923c" />
-    <rect x="941.8" y="93" width="11.3" height="9" fill="#facc15" />
-    <rect x="953.1" y="93" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="956.4" y="93" width="1.8" height="9" fill="#4ade80" />
+    <rect x="900.0" y="93" width="8.1" height="9" fill="#38bdf8" />
+    <rect x="908.1" y="93" width="8.4" height="9" fill="#a855f7" />
+    <rect x="916.5" y="93" width="8.8" height="9" fill="#818cf8" />
+    <rect x="925.3" y="93" width="12.9" height="9" fill="#f43f5e" />
+    <rect x="938.1" y="93" width="10.5" height="9" fill="#fb923c" />
+    <rect x="948.7" y="93" width="6.3" height="9" fill="#facc15" />
+    <rect x="955.0" y="93" width="4.4" height="9" fill="#2dd4bf" />
+    <rect x="959.4" y="93" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">66.1</text>
+    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">71.5</text>
     <text x="582" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">alien-signals v3.2.1</text>
+    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="900" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-messenger-chat-rooms-1"><rect x="900" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-messenger-chat-rooms-1)">
-    <rect x="900.0" y="119" width="4.9" height="9" fill="#38bdf8" />
-    <rect x="904.9" y="119" width="3.5" height="9" fill="#818cf8" />
-    <rect x="908.5" y="119" width="26.4" height="9" fill="#f43f5e" />
-    <rect x="934.9" y="119" width="10.4" height="9" fill="#fb923c" />
-    <rect x="945.2" y="119" width="6.4" height="9" fill="#facc15" />
-    <rect x="951.6" y="119" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="954.9" y="119" width="0.9" height="9" fill="#4ade80" />
+    <rect x="900.0" y="119" width="7.7" height="9" fill="#38bdf8" />
+    <rect x="907.7" y="119" width="7.1" height="9" fill="#a855f7" />
+    <rect x="914.8" y="119" width="8.8" height="9" fill="#818cf8" />
+    <rect x="923.6" y="119" width="20.4" height="9" fill="#f43f5e" />
+    <rect x="944.0" y="119" width="6.9" height="9" fill="#fb923c" />
+    <rect x="950.9" y="119" width="6.5" height="9" fill="#facc15" />
+    <rect x="957.3" y="119" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="960.6" y="119" width="1.8" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">63.4</text>
+    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">70.9</text>
     <text x="582" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">$mol_wire v1.0.1859</text>
+    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@pravosleva/reactive-engine v3.0.7-beta.3</text>
     <rect x="900" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-messenger-chat-rooms-2"><rect x="900" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-messenger-chat-rooms-2)">
-    <rect x="900.0" y="145" width="6.5" height="9" fill="#38bdf8" />
-    <rect x="906.5" y="145" width="8.8" height="9" fill="#818cf8" />
-    <rect x="915.3" y="145" width="18.0" height="9" fill="#f43f5e" />
-    <rect x="933.3" y="145" width="2.2" height="9" fill="#fb923c" />
-    <rect x="935.4" y="145" width="13.2" height="9" fill="#facc15" />
-    <rect x="948.6" y="145" width="3.3" height="9" fill="#2dd4bf" />
-    <rect x="951.9" y="145" width="3.5" height="9" fill="#4ade80" />
+    <rect x="900.0" y="145" width="8.8" height="9" fill="#38bdf8" />
+    <rect x="908.8" y="145" width="6.6" height="9" fill="#a855f7" />
+    <rect x="915.4" y="145" width="8.8" height="9" fill="#818cf8" />
+    <rect x="924.2" y="145" width="10.2" height="9" fill="#f43f5e" />
+    <rect x="934.5" y="145" width="13.2" height="9" fill="#fb923c" />
+    <rect x="947.7" y="145" width="5.4" height="9" fill="#facc15" />
+    <rect x="953.1" y="145" width="3.3" height="9" fill="#2dd4bf" />
+    <rect x="956.4" y="145" width="4.4" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">63.0</text>
+    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">69.1</text>
   </g>
   <g transform="translate(0, 1910)">
     <rect x="20" y="0" width="1080" height="184" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -1344,44 +1389,47 @@
     <text x="458.2" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 10%</text>
     <text x="38" y="102" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
     <text x="62" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@pravosleva/reactive-engine v3.0.7-beta.3</text>
-    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+4.9</text>
+    <text x="349" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+2.8</text>
     <rect x="356" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-trading-charts-terminal-0"><rect x="356" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-trading-charts-terminal-0)">
     <rect x="356.0" y="93" width="17.6" height="9" fill="#38bdf8" />
-    <rect x="373.6" y="93" width="17.6" height="9" fill="#818cf8" />
-    <rect x="391.2" y="93" width="1.7" height="9" fill="#f43f5e" />
-    <rect x="392.9" y="93" width="17.6" height="9" fill="#fb923c" />
-    <rect x="410.5" y="93" width="1.8" height="9" fill="#facc15" />
-    <rect x="412.3" y="93" width="8.8" height="9" fill="#4ade80" />
+    <rect x="373.6" y="93" width="13.2" height="9" fill="#a855f7" />
+    <rect x="386.8" y="93" width="17.6" height="9" fill="#818cf8" />
+    <rect x="404.4" y="93" width="1.7" height="9" fill="#f43f5e" />
+    <rect x="406.1" y="93" width="17.6" height="9" fill="#fb923c" />
+    <rect x="423.7" y="93" width="1.8" height="9" fill="#facc15" />
+    <rect x="425.6" y="93" width="8.8" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">74.0</text>
+    <text x="503" y="102" text-anchor="end" fill="#3b82f6" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">89.1</text>
     <text x="38" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">lite-signal v1.6.0</text>
+    <text x="62" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
     <rect x="356" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-trading-charts-terminal-1"><rect x="356" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-trading-charts-terminal-1)">
-    <rect x="356.0" y="119" width="16.4" height="9" fill="#38bdf8" />
-    <rect x="372.4" y="119" width="17.6" height="9" fill="#818cf8" />
-    <rect x="390.0" y="119" width="1.9" height="9" fill="#f43f5e" />
-    <rect x="391.9" y="119" width="17.6" height="9" fill="#fb923c" />
-    <rect x="409.5" y="119" width="3.8" height="9" fill="#facc15" />
-    <rect x="413.3" y="119" width="3.5" height="9" fill="#4ade80" />
+    <rect x="356.0" y="119" width="16.2" height="9" fill="#38bdf8" />
+    <rect x="372.2" y="119" width="16.8" height="9" fill="#a855f7" />
+    <rect x="389.0" y="119" width="17.6" height="9" fill="#818cf8" />
+    <rect x="406.6" y="119" width="2.1" height="9" fill="#f43f5e" />
+    <rect x="408.7" y="119" width="14.1" height="9" fill="#fb923c" />
+    <rect x="422.8" y="119" width="2.1" height="9" fill="#facc15" />
+    <rect x="424.9" y="119" width="7.0" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">69.1</text>
+    <text x="503" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">86.3</text>
     <text x="38" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="62" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="356" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="d-trading-charts-terminal-2"><rect x="356" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#d-trading-charts-terminal-2)">
-    <rect x="356.0" y="145" width="16.2" height="9" fill="#38bdf8" />
-    <rect x="372.2" y="145" width="17.6" height="9" fill="#818cf8" />
-    <rect x="389.8" y="145" width="2.1" height="9" fill="#f43f5e" />
-    <rect x="392.0" y="145" width="14.1" height="9" fill="#fb923c" />
-    <rect x="406.0" y="145" width="2.1" height="9" fill="#facc15" />
-    <rect x="408.1" y="145" width="7.0" height="9" fill="#4ade80" />
+    <rect x="356.0" y="145" width="15.4" height="9" fill="#38bdf8" />
+    <rect x="371.4" y="145" width="14.3" height="9" fill="#a855f7" />
+    <rect x="385.6" y="145" width="17.6" height="9" fill="#818cf8" />
+    <rect x="403.2" y="145" width="3.4" height="9" fill="#f43f5e" />
+    <rect x="406.6" y="145" width="9.2" height="9" fill="#fb923c" />
+    <rect x="415.8" y="145" width="2.2" height="9" fill="#facc15" />
+    <rect x="417.9" y="145" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">67.3</text>
+    <text x="503" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">74.4</text>
     <line x1="560" y1="44" x2="560" y2="170" stroke="#21262d" stroke-width="1" />
     <rect x="585" y="43" width="9" height="13" rx="1.8" fill="none" stroke="#10b981" stroke-width="1.4" />
     <circle cx="589.5" cy="53.8" r="0.8" fill="#10b981" />
@@ -1411,44 +1459,47 @@
     <text x="1008" y="79" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="9.5">DX 5%</text>
     <text x="582" y="102" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#1</text>
     <text x="606" y="102" fill="#f0f6fc" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="700">@pravosleva/reactive-engine v3.0.7-beta.3</text>
-    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+1.0</text>
+    <text x="893" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="9.5" font-weight="700">+1.4</text>
     <rect x="900" y="93" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-trading-charts-terminal-0"><rect x="900" y="93" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-trading-charts-terminal-0)">
     <rect x="900.0" y="93" width="13.2" height="9" fill="#38bdf8" />
-    <rect x="913.2" y="93" width="13.2" height="9" fill="#818cf8" />
-    <rect x="926.4" y="93" width="5.1" height="9" fill="#f43f5e" />
-    <rect x="931.5" y="93" width="22.0" height="9" fill="#fb923c" />
-    <rect x="953.5" y="93" width="1.8" height="9" fill="#facc15" />
-    <rect x="955.3" y="93" width="4.4" height="9" fill="#4ade80" />
+    <rect x="913.2" y="93" width="13.2" height="9" fill="#a855f7" />
+    <rect x="926.4" y="93" width="13.2" height="9" fill="#818cf8" />
+    <rect x="939.6" y="93" width="5.1" height="9" fill="#f43f5e" />
+    <rect x="944.8" y="93" width="22.0" height="9" fill="#fb923c" />
+    <rect x="966.8" y="93" width="1.8" height="9" fill="#facc15" />
+    <rect x="968.6" y="93" width="4.4" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">67.9</text>
+    <text x="1047" y="102" text-anchor="end" fill="#10b981" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">82.9</text>
     <text x="582" y="128" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#2</text>
-    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">lite-signal v1.6.0</text>
+    <text x="606" y="128" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
     <rect x="900" y="119" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-trading-charts-terminal-1"><rect x="900" y="119" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-trading-charts-terminal-1)">
-    <rect x="900.0" y="119" width="12.3" height="9" fill="#38bdf8" />
-    <rect x="912.3" y="119" width="13.2" height="9" fill="#818cf8" />
-    <rect x="925.5" y="119" width="5.8" height="9" fill="#f43f5e" />
-    <rect x="931.3" y="119" width="22.0" height="9" fill="#fb923c" />
-    <rect x="953.3" y="119" width="3.8" height="9" fill="#facc15" />
-    <rect x="957.1" y="119" width="1.8" height="9" fill="#4ade80" />
+    <rect x="900.0" y="119" width="12.2" height="9" fill="#38bdf8" />
+    <rect x="912.2" y="119" width="16.8" height="9" fill="#a855f7" />
+    <rect x="928.9" y="119" width="13.2" height="9" fill="#818cf8" />
+    <rect x="942.1" y="119" width="6.4" height="9" fill="#f43f5e" />
+    <rect x="948.6" y="119" width="17.6" height="9" fill="#fb923c" />
+    <rect x="966.1" y="119" width="2.1" height="9" fill="#facc15" />
+    <rect x="968.2" y="119" width="3.5" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">66.9</text>
+    <text x="1047" y="128" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">81.5</text>
     <text x="582" y="154" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">#3</text>
-    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@angular/core v22.3.0</text>
+    <text x="606" y="154" fill="#c9d1d9" font-family="'DejaVu Sans', sans-serif" font-size="12" font-weight="500">@vue/reactivity v3.5.46</text>
     <rect x="900" y="145" width="88" height="9" rx="4.5" fill="#21262d" />
     <defs><clipPath id="m-trading-charts-terminal-2"><rect x="900" y="145" width="88" height="9" rx="4.5" /></clipPath></defs>
     <g clip-path="url(#m-trading-charts-terminal-2)">
-    <rect x="900.0" y="145" width="12.2" height="9" fill="#38bdf8" />
-    <rect x="912.2" y="145" width="13.2" height="9" fill="#818cf8" />
-    <rect x="925.4" y="145" width="6.4" height="9" fill="#f43f5e" />
-    <rect x="931.8" y="145" width="17.6" height="9" fill="#fb923c" />
-    <rect x="949.4" y="145" width="2.1" height="9" fill="#facc15" />
-    <rect x="951.5" y="145" width="3.5" height="9" fill="#4ade80" />
+    <rect x="900.0" y="145" width="11.5" height="9" fill="#38bdf8" />
+    <rect x="911.5" y="145" width="14.3" height="9" fill="#a855f7" />
+    <rect x="925.8" y="145" width="13.2" height="9" fill="#818cf8" />
+    <rect x="939.0" y="145" width="10.2" height="9" fill="#f43f5e" />
+    <rect x="949.2" y="145" width="11.4" height="9" fill="#fb923c" />
+    <rect x="960.6" y="145" width="2.2" height="9" fill="#facc15" />
+    <rect x="962.8" y="145" width="1.8" height="9" fill="#4ade80" />
     </g>
-    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">62.5</text>
+    <text x="1047" y="154" text-anchor="end" fill="#8b949e" font-family="'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">73.3</text>
   </g>
-<text x="32" y="2144" fill="#6e7681" font-family="'DejaVu Sans Mono', monospace" font-size="11">Generated: 2026-12-03T10:16:51.482Z | Score: 0..100 weighted index (Speed, SmartGraph, NodeMem, TickMem, Leak, Isolation, DX)</text>
+<text x="32" y="2144" fill="#6e7681" font-family="'DejaVu Sans Mono', monospace" font-size="11">Generated: 2026-12-03T11:43:47.728Z | Score: 0..100 weighted index (Speed, Frame, SmartGraph, NodeMem, TickMem, Leak, Isolation, DX)</text>
 </svg>
