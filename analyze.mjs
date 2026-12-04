@@ -657,7 +657,7 @@ class MatrixAdvisorService extends AbstractService {
 
     return `# reactive-matrix-advisor
 
-![Reactive Matrix Advisor](./results/matrix-report.png)
+![Reactive Matrix Advisor](./results/matrix-report-mobile.png)
 
 Практический матричный анализатор для выбора реактивного движка под реальные продуктовые сценарии (для **Desktop / Laptop** и **Mobile / Low-RAM**), объединяющий физические замеры двух изолированных стендов и чек-лист архитектурных возможностей API:
 1. **Вычислительный коллайдер:** [\`mol-collider-benchmark\`](https://github.com/pravosleva/mol-collider-benchmark) (\`${report.sources.colliderTimestamp}\`)
